@@ -1,4 +1,4 @@
--- GENERATED 2026-11-28 - do not hand-edit
+-- GENERATED 2026-11-29 - do not hand-edit
 RecommendedStatsData_Targets = {
     ["DRUID_BALANCE_RAID"] = {
         ["crit"] = 325,
@@ -45,9 +45,9 @@ RecommendedStatsData_Targets = {
     ["MAGE_ARCANE_RAID"] = {
         ["crit"] = 390,
         ["critHigh"] = 412,
-        ["hit"] = 77,
+        ["hit"] = 78,
         ["hitHigh"] = 112,
-        ["haste"] = 89,
+        ["haste"] = 80,
         ["hasteHigh"] = 146,
     },
     ["MAGE_FIRE_RAID"] = {
@@ -77,9 +77,9 @@ RecommendedStatsData_Targets = {
         ["critHigh"] = 28,
     },
     ["PALADIN_RETRIBUTION_RAID"] = {
-        ["crit"] = 263,
+        ["crit"] = 277,
         ["critHigh"] = 296,
-        ["hit"] = 59,
+        ["hit"] = 57,
         ["hitHigh"] = 76,
         ["haste"] = 108,
         ["hasteHigh"] = 133,

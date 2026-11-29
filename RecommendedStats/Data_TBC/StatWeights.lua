@@ -1,4 +1,4 @@
--- GENERATED 2026-11-28 - do not hand-edit
+-- GENERATED 2026-11-29 - do not hand-edit
 RecommendedStatsData_StatWeights = {
     ["DRUID_BALANCE_RAID"] = {
         ["crit"] = -0.0939,
@@ -21,17 +21,17 @@ RecommendedStatsData_StatWeights = {
         ["hit"] = -0.0763,
     },
     ["HUNTER_MARKSMANSHIP_RAID"] = {
-        ["crit"] = -0.2059,
-        ["hit"] = -0.1986,
+        ["crit"] = -0.2196,
+        ["hit"] = -0.1999,
     },
     ["HUNTER_SURVIVAL_RAID"] = {
         ["crit"] = -0.1753,
         ["hit"] = -0.313,
     },
     ["MAGE_ARCANE_RAID"] = {
-        ["crit"] = -0.0981,
-        ["hit"] = -0.2478,
-        ["haste"] = -0.6798,
+        ["crit"] = -0.0968,
+        ["hit"] = -0.2452,
+        ["haste"] = -0.7249,
     },
     ["MAGE_FIRE_RAID"] = {
         ["crit"] = -0.1222,
@@ -51,9 +51,9 @@ RecommendedStatsData_StatWeights = {
         ["crit"] = -1.8224,
     },
     ["PALADIN_RETRIBUTION_RAID"] = {
-        ["crit"] = -0.1309,
-        ["hit"] = -0.1758,
-        ["haste"] = -0.7165,
+        ["crit"] = -0.1307,
+        ["hit"] = -0.1771,
+        ["haste"] = -0.727,
     },
     ["PRIEST_DISCIPLINE_RAID"] = {
         ["haste"] = -0.898,
