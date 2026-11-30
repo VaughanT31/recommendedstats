@@ -1,4 +1,4 @@
--- GENERATED 2026-11-29 - do not hand-edit
+-- GENERATED 2026-11-30 - do not hand-edit
 if (C_Seasons and C_Seasons.GetActiveSeason and C_Seasons.GetActiveSeason() == ((Enum and Enum.SeasonID and Enum.SeasonID.SeasonOfDiscovery) or 2)) then return end
 RecommendedStatsData_StatWeights = {
     ["DRUID_BALANCE_RAID"] = {
@@ -15,8 +15,8 @@ RecommendedStatsData_StatWeights = {
     },
     ["DRUID_RESTORATION_RAID"] = {},
     ["HUNTER_MARKSMANSHIP_RAID"] = {
-        ["hit"] = -0.1479,
-        ["crit"] = -0.1811,
+        ["hit"] = -0.1496,
+        ["crit"] = -0.2165,
     },
     ["MAGE_FIRE_RAID"] = {
         ["hit"] = -0.0626,

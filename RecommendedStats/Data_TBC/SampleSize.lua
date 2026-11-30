@@ -1,4 +1,4 @@
--- GENERATED 2026-11-29 - do not hand-edit
+-- GENERATED 2026-11-30 - do not hand-edit
 RecommendedStatsData_SampleSize = {
     ["DRUID_BALANCE_RAID"] = 20,
     ["DRUID_FERAL_RAID"] = 20,

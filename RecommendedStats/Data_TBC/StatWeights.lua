@@ -1,4 +1,4 @@
--- GENERATED 2026-11-29 - do not hand-edit
+-- GENERATED 2026-11-30 - do not hand-edit
 RecommendedStatsData_StatWeights = {
     ["DRUID_BALANCE_RAID"] = {
         ["crit"] = -0.0939,
@@ -25,8 +25,8 @@ RecommendedStatsData_StatWeights = {
         ["hit"] = -0.1999,
     },
     ["HUNTER_SURVIVAL_RAID"] = {
-        ["crit"] = -0.1753,
-        ["hit"] = -0.313,
+        ["crit"] = -0.1615,
+        ["hit"] = -0.3147,
     },
     ["MAGE_ARCANE_RAID"] = {
         ["crit"] = -0.0968,
@@ -39,13 +39,13 @@ RecommendedStatsData_StatWeights = {
         ["haste"] = -0.3863,
     },
     ["MAGE_FROST_RAID"] = {
-        ["crit"] = -0.1425,
-        ["hit"] = -0.18,
-        ["haste"] = -0.74,
+        ["crit"] = -0.1272,
+        ["hit"] = -0.1781,
+        ["haste"] = -0.7323,
     },
     ["PALADIN_HOLY_RAID"] = {
-        ["crit"] = -0.2217,
-        ["haste"] = -0.883,
+        ["crit"] = -0.2269,
+        ["haste"] = -0.9336,
     },
     ["PALADIN_PROTECTION_RAID"] = {
         ["crit"] = -1.8224,
@@ -79,9 +79,9 @@ RecommendedStatsData_StatWeights = {
         ["hit"] = -0.1972,
     },
     ["SHAMAN_ELEMENTAL_RAID"] = {
-        ["crit"] = -0.117,
-        ["hit"] = -0.1984,
-        ["haste"] = -0.4141,
+        ["crit"] = -0.1171,
+        ["hit"] = -0.2028,
+        ["haste"] = -0.4556,
     },
     ["SHAMAN_ENHANCEMENT_RAID"] = {
         ["crit"] = -0.1538,
@@ -108,8 +108,8 @@ RecommendedStatsData_StatWeights = {
         ["haste"] = -0.3398,
     },
     ["WARRIOR_ARMS_RAID"] = {
-        ["crit"] = -0.185,
-        ["hit"] = -0.2206,
+        ["crit"] = -0.1842,
+        ["hit"] = -0.2341,
     },
     ["WARRIOR_FURY_RAID"] = {
         ["crit"] = -0.1026,
