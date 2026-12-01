@@ -1,4 +1,4 @@
--- GENERATED 2026-11-30 - do not hand-edit
+-- GENERATED 2026-12-01 - do not hand-edit
 if (C_Seasons and C_Seasons.GetActiveSeason and C_Seasons.GetActiveSeason() == ((Enum and Enum.SeasonID and Enum.SeasonID.SeasonOfDiscovery) or 2)) then return end
 RecommendedStatsData_BiS = {
     ["DRUID_BALANCE_RAID"] = {
@@ -2840,8 +2840,8 @@ RecommendedStatsData_BiS = {
             ["altItemID"] = 22464,
             ["altPct"] = 16,
             ["altIlvl"] = 92,
-            ["enchantID"] = 1893,
-            ["enchantPct"] = 53,
+            ["enchantID"] = 1891,
+            ["enchantPct"] = 47,
             ["changedAt"] = "2000-01-01",
         },
         ["WAIST"] = {
@@ -2893,38 +2893,38 @@ RecommendedStatsData_BiS = {
         },
         ["FINGER_1"] = {
             ["itemID"] = 21620,
-            ["pct"] = 68,
+            ["pct"] = 74,
             ["ilvl"] = 78,
-            ["altItemID"] = 23065,
-            ["altPct"] = 47,
-            ["altIlvl"] = 92,
+            ["altItemID"] = 19382,
+            ["altPct"] = 42,
+            ["altIlvl"] = 83,
             ["changedAt"] = "2000-01-01",
         },
         ["FINGER_2"] = {
-            ["itemID"] = 19382,
+            ["itemID"] = 23065,
             ["pct"] = 47,
-            ["ilvl"] = 83,
+            ["ilvl"] = 92,
             ["altItemID"] = 22939,
             ["altPct"] = 32,
             ["altIlvl"] = 83,
-            ["changedAt"] = "2000-01-01",
+            ["changedAt"] = "2026-12-01",
         },
         ["TRINKET_1"] = {
             ["itemID"] = 23047,
             ["pct"] = 100,
             ["ilvl"] = 90,
-            ["altItemID"] = 19950,
-            ["altPct"] = 11,
-            ["altIlvl"] = 68,
+            ["altItemID"] = 20636,
+            ["altPct"] = 16,
+            ["altIlvl"] = 71,
             ["changedAt"] = "2000-01-01",
         },
         ["TRINKET_2"] = {
             ["itemID"] = 19395,
-            ["pct"] = 63,
+            ["pct"] = 58,
             ["ilvl"] = 75,
-            ["altItemID"] = 20636,
+            ["altItemID"] = 19950,
             ["altPct"] = 11,
-            ["altIlvl"] = 71,
+            ["altIlvl"] = 68,
             ["changedAt"] = "2000-01-01",
         },
         ["BACK"] = {
@@ -2954,7 +2954,7 @@ RecommendedStatsData_BiS = {
             ["altPct"] = 5,
             ["altIlvl"] = 90,
             ["enchantID"] = 929,
-            ["enchantPct"] = 63,
+            ["enchantPct"] = 58,
             ["changedAt"] = "2000-01-01",
         },
         ["RANGED"] = {

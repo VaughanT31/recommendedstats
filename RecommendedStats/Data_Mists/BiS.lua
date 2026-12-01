@@ -1,4 +1,4 @@
--- GENERATED 2026-11-30 - do not hand-edit
+-- GENERATED 2026-12-01 - do not hand-edit
 RecommendedStatsData_BiS = {
     ["DEATHKNIGHT_BLOOD_RAID"] = {
         ["HEAD"] = {
@@ -5570,7 +5570,7 @@ RecommendedStatsData_BiS = {
             ["altIlvl"] = 549,
             ["gemID"] = 76643,
             ["gemPct"] = 25,
-            ["changedAt"] = "2026-11-17",
+            ["changedAt"] = "2026-12-01",
         },
         ["TRINKET_1"] = {
             ["itemID"] = 96558,
@@ -5939,7 +5939,7 @@ RecommendedStatsData_BiS = {
             ["enchantPct"] = 5,
             ["gemID"] = 76697,
             ["gemPct"] = 30,
-            ["changedAt"] = "2000-01-01",
+            ["changedAt"] = "2026-12-01",
         },
         ["FINGER_2"] = {
             ["itemID"] = 104615,
@@ -5952,7 +5952,7 @@ RecommendedStatsData_BiS = {
             ["enchantPct"] = 5,
             ["gemID"] = 76697,
             ["gemPct"] = 35,
-            ["changedAt"] = "2000-01-01",
+            ["changedAt"] = "2026-12-01",
         },
         ["TRINKET_1"] = {
             ["itemID"] = 104463,
