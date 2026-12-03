@@ -1,10 +1,10 @@
--- GENERATED 2026-12-02 - do not hand-edit
+-- GENERATED 2026-12-03 - do not hand-edit
 RecommendedStatsData_Targets = {
     ["DRUID_BALANCE_RAID"] = {
-        ["crit"] = 325,
-        ["critHigh"] = 359,
+        ["crit"] = 324,
+        ["critHigh"] = 353,
         ["hit"] = 129,
-        ["hitHigh"] = 139,
+        ["hitHigh"] = 141,
         ["haste"] = 137,
         ["hasteHigh"] = 190,
     },
@@ -28,7 +28,7 @@ RecommendedStatsData_Targets = {
         ["crit"] = 323,
         ["critHigh"] = 362,
         ["hit"] = 99,
-        ["hitHigh"] = 111,
+        ["hitHigh"] = 115,
     },
     ["HUNTER_MARKSMANSHIP_RAID"] = {
         ["crit"] = 259,
@@ -37,18 +37,18 @@ RecommendedStatsData_Targets = {
         ["hitHigh"] = 142,
     },
     ["HUNTER_SURVIVAL_RAID"] = {
-        ["crit"] = 230,
-        ["critHigh"] = 269,
+        ["crit"] = 238,
+        ["critHigh"] = 287,
         ["hit"] = 58,
-        ["hitHigh"] = 83,
+        ["hitHigh"] = 95,
     },
     ["MAGE_ARCANE_RAID"] = {
         ["crit"] = 390,
         ["critHigh"] = 412,
         ["hit"] = 78,
         ["hitHigh"] = 112,
-        ["haste"] = 80,
-        ["hasteHigh"] = 146,
+        ["haste"] = 89,
+        ["hasteHigh"] = 166,
     },
     ["MAGE_FIRE_RAID"] = {
         ["crit"] = 362,
@@ -119,11 +119,11 @@ RecommendedStatsData_Targets = {
         ["hitHigh"] = 315,
     },
     ["SHAMAN_ELEMENTAL_RAID"] = {
-        ["crit"] = 385,
+        ["crit"] = 391,
         ["critHigh"] = 458,
         ["hit"] = 102,
         ["hitHigh"] = 131,
-        ["haste"] = 145,
+        ["haste"] = 131,
         ["hasteHigh"] = 194,
     },
     ["SHAMAN_ENHANCEMENT_RAID"] = {
@@ -141,9 +141,9 @@ RecommendedStatsData_Targets = {
         ["hasteHigh"] = 267,
     },
     ["WARLOCK_AFFLICTION_RAID"] = {
-        ["crit"] = 346,
-        ["critHigh"] = 371,
-        ["hit"] = 177,
+        ["crit"] = 349,
+        ["critHigh"] = 387,
+        ["hit"] = 178,
         ["hitHigh"] = 202,
         ["haste"] = 83,
         ["hasteHigh"] = 163,

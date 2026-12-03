@@ -1,9 +1,9 @@
--- GENERATED 2026-12-02 - do not hand-edit
+-- GENERATED 2026-12-03 - do not hand-edit
 RecommendedStatsData_StatWeights = {
     ["DRUID_BALANCE_RAID"] = {
-        ["crit"] = -0.0939,
-        ["hit"] = -0.1305,
-        ["haste"] = -0.3917,
+        ["crit"] = -0.0833,
+        ["hit"] = -0.1532,
+        ["haste"] = -0.3547,
     },
     ["DRUID_FERAL_RAID"] = {
         ["crit"] = -0.1134,
@@ -14,24 +14,24 @@ RecommendedStatsData_StatWeights = {
         ["hit"] = -0.0783,
     },
     ["DRUID_RESTORATION_RAID"] = {
-        ["haste"] = -0.54,
+        ["haste"] = -0.5139,
     },
     ["HUNTER_BEASTMASTERY_RAID"] = {
-        ["crit"] = -0.137,
-        ["hit"] = -0.0763,
+        ["crit"] = -0.1369,
+        ["hit"] = -0.0796,
     },
     ["HUNTER_MARKSMANSHIP_RAID"] = {
         ["crit"] = -0.2196,
         ["hit"] = -0.1999,
     },
     ["HUNTER_SURVIVAL_RAID"] = {
-        ["crit"] = -0.1615,
-        ["hit"] = -0.3147,
+        ["crit"] = -0.1729,
+        ["hit"] = -0.3203,
     },
     ["MAGE_ARCANE_RAID"] = {
-        ["crit"] = -0.0976,
-        ["hit"] = -0.245,
-        ["haste"] = -0.7249,
+        ["crit"] = -0.0977,
+        ["hit"] = -0.2388,
+        ["haste"] = -0.6575,
     },
     ["MAGE_FIRE_RAID"] = {
         ["crit"] = -0.122,
@@ -39,7 +39,7 @@ RecommendedStatsData_StatWeights = {
         ["haste"] = -0.3986,
     },
     ["MAGE_FROST_RAID"] = {
-        ["crit"] = -0.1272,
+        ["crit"] = -0.1244,
         ["hit"] = -0.1781,
         ["haste"] = -0.7323,
     },
@@ -79,9 +79,9 @@ RecommendedStatsData_StatWeights = {
         ["hit"] = -0.1972,
     },
     ["SHAMAN_ELEMENTAL_RAID"] = {
-        ["crit"] = -0.1171,
-        ["hit"] = -0.2028,
-        ["haste"] = -0.4556,
+        ["crit"] = -0.1161,
+        ["hit"] = -0.2018,
+        ["haste"] = -0.4752,
     },
     ["SHAMAN_ENHANCEMENT_RAID"] = {
         ["crit"] = -0.1538,
@@ -93,9 +93,9 @@ RecommendedStatsData_StatWeights = {
         ["haste"] = -0.28,
     },
     ["WARLOCK_AFFLICTION_RAID"] = {
-        ["crit"] = -0.1084,
-        ["hit"] = -0.1009,
-        ["haste"] = -0.4278,
+        ["crit"] = -0.1106,
+        ["hit"] = -0.1,
+        ["haste"] = -0.4313,
     },
     ["WARLOCK_DEMONOLOGY_RAID"] = {
         ["crit"] = -0.1107,
