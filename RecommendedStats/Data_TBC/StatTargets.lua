@@ -1,4 +1,4 @@
--- GENERATED 2026-12-03 - do not hand-edit
+-- GENERATED 2026-12-04 - do not hand-edit
 RecommendedStatsData_Targets = {
     ["DRUID_BALANCE_RAID"] = {
         ["crit"] = 324,
@@ -51,19 +51,19 @@ RecommendedStatsData_Targets = {
         ["hasteHigh"] = 166,
     },
     ["MAGE_FIRE_RAID"] = {
-        ["crit"] = 362,
+        ["crit"] = 360,
         ["critHigh"] = 431,
         ["hit"] = 151,
         ["hitHigh"] = 170,
-        ["haste"] = 59,
+        ["haste"] = 61,
         ["hasteHigh"] = 113,
     },
     ["MAGE_FROST_RAID"] = {
-        ["crit"] = 354,
-        ["critHigh"] = 410,
+        ["crit"] = 342,
+        ["critHigh"] = 399,
         ["hit"] = 152,
         ["hitHigh"] = 166,
-        ["haste"] = 60,
+        ["haste"] = 83,
         ["hasteHigh"] = 145,
     },
     ["PALADIN_HOLY_RAID"] = {
@@ -90,7 +90,7 @@ RecommendedStatsData_Targets = {
     },
     ["PRIEST_HOLY_RAID"] = {
         ["haste"] = 118,
-        ["hasteHigh"] = 175,
+        ["hasteHigh"] = 180,
     },
     ["PRIEST_SHADOW_RAID"] = {
         ["crit"] = 135,
@@ -107,7 +107,7 @@ RecommendedStatsData_Targets = {
         ["hitHigh"] = 303,
     },
     ["ROGUE_COMBAT_RAID"] = {
-        ["crit"] = 234,
+        ["crit"] = 238,
         ["critHigh"] = 285,
         ["hit"] = 313,
         ["hitHigh"] = 319,
@@ -119,17 +119,17 @@ RecommendedStatsData_Targets = {
         ["hitHigh"] = 315,
     },
     ["SHAMAN_ELEMENTAL_RAID"] = {
-        ["crit"] = 391,
+        ["crit"] = 400,
         ["critHigh"] = 458,
-        ["hit"] = 102,
+        ["hit"] = 120,
         ["hitHigh"] = 131,
-        ["haste"] = 131,
+        ["haste"] = 145,
         ["hasteHigh"] = 194,
     },
     ["SHAMAN_ENHANCEMENT_RAID"] = {
-        ["crit"] = 260,
-        ["critHigh"] = 305,
-        ["hit"] = 174,
+        ["crit"] = 266,
+        ["critHigh"] = 316,
+        ["hit"] = 179,
         ["hitHigh"] = 199,
         ["haste"] = 64,
         ["hasteHigh"] = 102,
@@ -165,7 +165,7 @@ RecommendedStatsData_Targets = {
         ["hasteHigh"] = 177,
     },
     ["WARRIOR_ARMS_RAID"] = {
-        ["crit"] = 329,
+        ["crit"] = 330,
         ["critHigh"] = 360,
         ["hit"] = 135,
         ["hitHigh"] = 155,

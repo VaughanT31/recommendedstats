@@ -1,4 +1,4 @@
--- GENERATED 2026-12-03 - do not hand-edit
+-- GENERATED 2026-12-04 - do not hand-edit
 RecommendedStatsData_Targets = {
     ["DEATHKNIGHT_BLOOD_RAID"] = {
         ["haste"] = 4642,
@@ -94,7 +94,7 @@ RecommendedStatsData_Targets = {
         ["crit"] = 18285,
         ["critHigh"] = 18954,
         ["mastery"] = 13168,
-        ["masteryHigh"] = 15168,
+        ["masteryHigh"] = 14745,
     },
     ["MAGE_FROST_RAID"] = {
         ["haste"] = 14289,
@@ -105,8 +105,8 @@ RecommendedStatsData_Targets = {
         ["masteryHigh"] = 17071,
     },
     ["MONK_BREWMASTER_RAID"] = {
-        ["haste"] = 10314,
-        ["hasteHigh"] = 12008,
+        ["haste"] = 10287,
+        ["hasteHigh"] = 11810,
         ["crit"] = 19512,
         ["critHigh"] = 21102,
         ["mastery"] = 2681,
@@ -137,12 +137,12 @@ RecommendedStatsData_Targets = {
         ["masteryHigh"] = 27123,
     },
     ["PALADIN_PROTECTION_RAID"] = {
-        ["haste"] = 18290,
+        ["haste"] = 18273,
         ["hasteHigh"] = 19404,
         ["crit"] = 14135,
         ["critHigh"] = 16831,
         ["mastery"] = 3220,
-        ["masteryHigh"] = 6538,
+        ["masteryHigh"] = 6227,
     },
     ["PALADIN_RETRIBUTION_RAID"] = {
         ["haste"] = 15550,

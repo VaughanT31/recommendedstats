@@ -1,10 +1,10 @@
-## Interface: 120105, 120107
+## Interface: 120107
 ## Title: RecommendedStats
 ## Notes: Your secondary stats vs top-player targets, with BiS.
 ## Notes-ruRU: Ваши вторичные характеристики в сравнении с показателями топовых игроков, включая BiS.
 ## Notes-frFR: Vos caractéristiques secondaires par rapport aux objectifs des meilleurs joueurs, avec les BiS.
 ## Author: CtrlShift_Zed
-## Version: 2026-12-03
+## Version: 2026-12-04
 ## Category: CtrlShift_Zed
 ## IconTexture: Interface\AddOns\RecommendedStats\icon
 ## SavedVariables: RecommendedStatsDB

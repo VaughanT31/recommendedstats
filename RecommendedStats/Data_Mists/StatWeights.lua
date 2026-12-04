@@ -1,4 +1,4 @@
--- GENERATED 2026-12-03 - do not hand-edit
+-- GENERATED 2026-12-04 - do not hand-edit
 RecommendedStatsData_StatWeights = {
     ["DEATHKNIGHT_BLOOD_RAID"] = {
         ["haste"] = -0.4429,
@@ -26,9 +26,9 @@ RecommendedStatsData_StatWeights = {
         ["mastery"] = -0.1066,
     },
     ["DRUID_GUARDIAN_RAID"] = {
-        ["haste"] = -0.2308,
-        ["crit"] = -0.1968,
-        ["mastery"] = -0.6368,
+        ["haste"] = -0.2307,
+        ["crit"] = -0.196,
+        ["mastery"] = -0.6479,
     },
     ["DRUID_RESTORATION_RAID"] = {
         ["haste"] = -0.3169,
@@ -58,7 +58,7 @@ RecommendedStatsData_StatWeights = {
     ["MAGE_FIRE_RAID"] = {
         ["haste"] = -0.1945,
         ["crit"] = -0.0452,
-        ["mastery"] = -0.0847,
+        ["mastery"] = -0.0691,
     },
     ["MAGE_FROST_RAID"] = {
         ["haste"] = -0.066,
@@ -66,9 +66,9 @@ RecommendedStatsData_StatWeights = {
         ["mastery"] = -0.1075,
     },
     ["MONK_BREWMASTER_RAID"] = {
-        ["haste"] = -0.2589,
-        ["crit"] = -0.1924,
-        ["mastery"] = -1.2857,
+        ["haste"] = -0.3469,
+        ["crit"] = -0.2913,
+        ["mastery"] = -1.3011,
     },
     ["MONK_MISTWEAVER_RAID"] = {
         ["haste"] = -0.5093,
@@ -86,9 +86,9 @@ RecommendedStatsData_StatWeights = {
         ["mastery"] = -0.1974,
     },
     ["PALADIN_PROTECTION_RAID"] = {
-        ["haste"] = -0.0367,
-        ["crit"] = -0.2904,
-        ["mastery"] = -0.4696,
+        ["haste"] = -0.2233,
+        ["crit"] = -0.3743,
+        ["mastery"] = -0.4709,
     },
     ["PALADIN_RETRIBUTION_RAID"] = {
         ["haste"] = -0.0164,

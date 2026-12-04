@@ -1,4 +1,4 @@
--- GENERATED 2026-12-03 - do not hand-edit
+-- GENERATED 2026-12-04 - do not hand-edit
 RecommendedStatsData_Talents = {
     ["DEATHKNIGHT_BLOOD_RAID"] = {
         ["n"] = 20,
@@ -398,7 +398,7 @@ RecommendedStatsData_Talents = {
             },
             {
                 ["spellID"] = 57856,
-                ["pct"] = 55,
+                ["pct"] = 50,
             },
             {
                 ["spellID"] = 116238,
@@ -414,7 +414,7 @@ RecommendedStatsData_Talents = {
             },
             {
                 ["spellID"] = 54733,
-                ["pct"] = 25,
+                ["pct"] = 30,
             },
         },
     },

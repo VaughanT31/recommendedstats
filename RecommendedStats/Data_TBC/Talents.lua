@@ -1,4 +1,4 @@
--- GENERATED 2026-12-03 - do not hand-edit
+-- GENERATED 2026-12-04 - do not hand-edit
 RecommendedStatsData_Talents = {
     ["DRUID_BALANCE_RAID"] = {
         ["n"] = 20,
@@ -35,7 +35,7 @@ RecommendedStatsData_Talents = {
                     44,
                     17,
                 },
-                ["pct"] = 55,
+                ["pct"] = 50,
             },
             {
                 ["split"] = {
@@ -43,12 +43,12 @@ RecommendedStatsData_Talents = {
                     47,
                     14,
                 },
-                ["pct"] = 45,
+                ["pct"] = 50,
             },
         },
         ["median"] = {
             0,
-            44,
+            47,
             17,
         },
     },
@@ -225,7 +225,7 @@ RecommendedStatsData_Talents = {
                     48,
                     11,
                 },
-                ["pct"] = 60,
+                ["pct"] = 65,
             },
             {
                 ["split"] = {
@@ -233,7 +233,7 @@ RecommendedStatsData_Talents = {
                     40,
                     21,
                 },
-                ["pct"] = 15,
+                ["pct"] = 10,
             },
             {
                 ["split"] = {
@@ -259,21 +259,21 @@ RecommendedStatsData_Talents = {
                     0,
                     43,
                 },
-                ["pct"] = 60,
-            },
-            {
-                ["split"] = {
-                    13,
-                    0,
-                    48,
-                },
-                ["pct"] = 20,
+                ["pct"] = 65,
             },
             {
                 ["split"] = {
                     17,
                     0,
                     44,
+                },
+                ["pct"] = 15,
+            },
+            {
+                ["split"] = {
+                    13,
+                    0,
+                    48,
                 },
                 ["pct"] = 15,
             },
@@ -577,15 +577,7 @@ RecommendedStatsData_Talents = {
                     45,
                     14,
                 },
-                ["pct"] = 65,
-            },
-            {
-                ["split"] = {
-                    17,
-                    44,
-                    0,
-                },
-                ["pct"] = 15,
+                ["pct"] = 60,
             },
             {
                 ["split"] = {
@@ -593,7 +585,15 @@ RecommendedStatsData_Talents = {
                     45,
                     0,
                 },
-                ["pct"] = 10,
+                ["pct"] = 15,
+            },
+            {
+                ["split"] = {
+                    1,
+                    46,
+                    14,
+                },
+                ["pct"] = 15,
             },
         },
         ["median"] = {
