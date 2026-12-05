@@ -1,4 +1,4 @@
--- GENERATED 2026-12-04 - do not hand-edit
+-- GENERATED 2026-12-05 - do not hand-edit
 RecommendedStatsData_BiS = {
     ["DEATHKNIGHT_BLOOD_RAID"] = {
         ["HEAD"] = {

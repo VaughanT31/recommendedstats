@@ -1,4 +1,4 @@
--- GENERATED 2026-12-04 - do not hand-edit
+-- GENERATED 2026-12-05 - do not hand-edit
 if (C_Seasons and C_Seasons.GetActiveSeason and C_Seasons.GetActiveSeason() == ((Enum and Enum.SeasonID and Enum.SeasonID.SeasonOfDiscovery) or 2)) then return end
 RecommendedStatsData_Talents = {
     ["DRUID_BALANCE_RAID"] = {
@@ -360,7 +360,7 @@ RecommendedStatsData_Talents = {
                     30,
                     0,
                 },
-                ["pct"] = 69,
+                ["pct"] = 75,
             },
             {
                 ["split"] = {
@@ -368,7 +368,7 @@ RecommendedStatsData_Talents = {
                     32,
                     0,
                 },
-                ["pct"] = 31,
+                ["pct"] = 25,
             },
         },
         ["median"] = {

@@ -1,4 +1,4 @@
--- GENERATED 2026-12-04 - do not hand-edit
+-- GENERATED 2026-12-05 - do not hand-edit
 RecommendedStatsData_Talents = {
     ["DRUID_BALANCE_RAID"] = {
         ["n"] = 20,
@@ -103,7 +103,7 @@ RecommendedStatsData_Talents = {
                     0,
                     61,
                 },
-                ["pct"] = 25,
+                ["pct"] = 20,
             },
             {
                 ["split"] = {
@@ -117,7 +117,7 @@ RecommendedStatsData_Talents = {
         ["median"] = {
             21,
             0,
-            49,
+            40,
         },
     },
     ["HUNTER_BEASTMASTERY_RAID"] = {
@@ -259,21 +259,21 @@ RecommendedStatsData_Talents = {
                     0,
                     43,
                 },
-                ["pct"] = 65,
-            },
-            {
-                ["split"] = {
-                    17,
-                    0,
-                    44,
-                },
-                ["pct"] = 15,
+                ["pct"] = 60,
             },
             {
                 ["split"] = {
                     13,
                     0,
                     48,
+                },
+                ["pct"] = 20,
+            },
+            {
+                ["split"] = {
+                    17,
+                    0,
+                    44,
                 },
                 ["pct"] = 15,
             },
@@ -391,16 +391,16 @@ RecommendedStatsData_Talents = {
             },
             {
                 ["split"] = {
-                    42,
-                    19,
+                    41,
+                    20,
                     0,
                 },
                 ["pct"] = 30,
             },
             {
                 ["split"] = {
-                    41,
-                    20,
+                    42,
+                    19,
                     0,
                 },
                 ["pct"] = 25,
@@ -675,16 +675,16 @@ RecommendedStatsData_Talents = {
         ["builds"] = {
             {
                 ["split"] = {
-                    1,
-                    39,
+                    0,
+                    40,
                     21,
                 },
                 ["pct"] = 45,
             },
             {
                 ["split"] = {
-                    0,
-                    40,
+                    1,
+                    39,
                     21,
                 },
                 ["pct"] = 40,

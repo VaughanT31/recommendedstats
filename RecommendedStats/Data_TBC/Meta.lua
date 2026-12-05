@@ -1,7 +1,7 @@
--- GENERATED 2026-12-04 - do not hand-edit
+-- GENERATED 2026-12-05 - do not hand-edit
 RecommendedStatsData_Meta = {
     ["schema"] = 1,
-    ["updated"] = "2026-12-04",
+    ["updated"] = "2026-12-05",
     ["gamePatch"] = "2.5.6",
     ["sampleSize"] = 20,
     ["source"] = "Warcraft Logs",
