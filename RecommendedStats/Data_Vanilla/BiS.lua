@@ -1,4 +1,4 @@
--- GENERATED 2026-12-05 - do not hand-edit
+-- GENERATED 2026-12-06 - do not hand-edit
 if (C_Seasons and C_Seasons.GetActiveSeason and C_Seasons.GetActiveSeason() == ((Enum and Enum.SeasonID and Enum.SeasonID.SeasonOfDiscovery) or 2)) then return end
 RecommendedStatsData_BiS = {
     ["DRUID_BALANCE_RAID"] = {
@@ -3341,10 +3341,10 @@ RecommendedStatsData_BiS = {
         },
         ["WRIST"] = {
             ["itemID"] = 22936,
-            ["pct"] = 60,
+            ["pct"] = 65,
             ["ilvl"] = 83,
             ["altItemID"] = 21618,
-            ["altPct"] = 40,
+            ["altPct"] = 35,
             ["altIlvl"] = 78,
             ["enchantID"] = 1885,
             ["enchantPct"] = 100,
@@ -3366,7 +3366,7 @@ RecommendedStatsData_BiS = {
             ["pct"] = 95,
             ["ilvl"] = 85,
             ["altItemID"] = 19432,
-            ["altPct"] = 20,
+            ["altPct"] = 25,
             ["altIlvl"] = 75,
             ["changedAt"] = "2000-01-01",
         },
@@ -3375,7 +3375,7 @@ RecommendedStatsData_BiS = {
             ["pct"] = 55,
             ["ilvl"] = 67,
             ["altItemID"] = 21677,
-            ["altPct"] = 20,
+            ["altPct"] = 15,
             ["altIlvl"] = 78,
             ["changedAt"] = "2000-01-01",
         },
@@ -3396,10 +3396,10 @@ RecommendedStatsData_BiS = {
         },
         ["BACK"] = {
             ["itemID"] = 23045,
-            ["pct"] = 75,
+            ["pct"] = 80,
             ["ilvl"] = 90,
             ["altItemID"] = 21710,
-            ["altPct"] = 20,
+            ["altPct"] = 15,
             ["altIlvl"] = 88,
             ["enchantID"] = 849,
             ["enchantPct"] = 75,
@@ -3429,10 +3429,10 @@ RecommendedStatsData_BiS = {
         },
         ["RANGED"] = {
             ["itemID"] = 22812,
-            ["pct"] = 65,
+            ["pct"] = 60,
             ["ilvl"] = 89,
             ["altItemID"] = 22811,
-            ["altPct"] = 15,
+            ["altPct"] = 20,
             ["altIlvl"] = 83,
             ["enchantID"] = 664,
             ["enchantPct"] = 80,

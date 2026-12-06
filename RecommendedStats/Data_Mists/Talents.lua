@@ -1,4 +1,4 @@
--- GENERATED 2026-12-05 - do not hand-edit
+-- GENERATED 2026-12-06 - do not hand-edit
 RecommendedStatsData_Talents = {
     ["DEATHKNIGHT_BLOOD_RAID"] = {
         ["n"] = 20,
@@ -295,9 +295,7 @@ RecommendedStatsData_Talents = {
             },
             {
                 ["spellID"] = 132469,
-                ["pct"] = 95,
-                ["altSpellID"] = 102359,
-                ["altPct"] = 5,
+                ["pct"] = 100,
             },
             {
                 ["spellID"] = 106737,
@@ -320,11 +318,11 @@ RecommendedStatsData_Talents = {
                 ["pct"] = 100,
             },
             {
-                ["spellID"] = 114234,
+                ["spellID"] = 54825,
                 ["pct"] = 95,
             },
             {
-                ["spellID"] = 54825,
+                ["spellID"] = 114234,
                 ["pct"] = 90,
             },
             {
@@ -337,14 +335,14 @@ RecommendedStatsData_Talents = {
             },
             {
                 ["spellID"] = 114338,
-                ["pct"] = 45,
+                ["pct"] = 50,
             },
             {
                 ["spellID"] = 107059,
                 ["pct"] = 15,
             },
             {
-                ["spellID"] = 114333,
+                ["spellID"] = 47180,
                 ["pct"] = 10,
             },
         },
