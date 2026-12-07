@@ -1,4 +1,4 @@
--- GENERATED 2026-12-06 - do not hand-edit
+-- GENERATED 2026-12-07 - do not hand-edit
 RecommendedStatsData_StatWeights = {
     ["DRUID_BALANCE_RAID"] = {
         ["crit"] = -0.0833,
@@ -17,8 +17,8 @@ RecommendedStatsData_StatWeights = {
         ["haste"] = -0.5135,
     },
     ["HUNTER_BEASTMASTERY_RAID"] = {
-        ["crit"] = -0.1315,
-        ["hit"] = -0.0847,
+        ["crit"] = -0.1324,
+        ["hit"] = -0.0833,
     },
     ["HUNTER_MARKSMANSHIP_RAID"] = {
         ["crit"] = -0.2188,
@@ -29,9 +29,9 @@ RecommendedStatsData_StatWeights = {
         ["hit"] = -0.3203,
     },
     ["MAGE_ARCANE_RAID"] = {
-        ["crit"] = -0.1017,
-        ["hit"] = -0.2614,
-        ["haste"] = -0.6515,
+        ["crit"] = -0.1043,
+        ["hit"] = -0.2645,
+        ["haste"] = -0.5765,
     },
     ["MAGE_FIRE_RAID"] = {
         ["crit"] = -0.1374,
@@ -56,15 +56,15 @@ RecommendedStatsData_StatWeights = {
         ["haste"] = -0.7272,
     },
     ["PRIEST_DISCIPLINE_RAID"] = {
-        ["haste"] = -0.8828,
+        ["haste"] = -0.8668,
     },
     ["PRIEST_HOLY_RAID"] = {
         ["haste"] = -0.6031,
     },
     ["PRIEST_SHADOW_RAID"] = {
-        ["crit"] = -0.2124,
-        ["hit"] = -0.1469,
-        ["haste"] = -0.5809,
+        ["crit"] = -0.2067,
+        ["hit"] = -0.1661,
+        ["haste"] = -0.5641,
     },
     ["ROGUE_ASSASSINATION_RAID"] = {
         ["crit"] = -0.1489,
@@ -79,9 +79,9 @@ RecommendedStatsData_StatWeights = {
         ["hit"] = -0.1972,
     },
     ["SHAMAN_ELEMENTAL_RAID"] = {
-        ["crit"] = -0.1154,
-        ["hit"] = -0.2099,
-        ["haste"] = -0.4581,
+        ["crit"] = -0.1076,
+        ["hit"] = -0.2041,
+        ["haste"] = -0.4073,
     },
     ["SHAMAN_ENHANCEMENT_RAID"] = {
         ["crit"] = -0.1561,
@@ -108,8 +108,8 @@ RecommendedStatsData_StatWeights = {
         ["haste"] = -0.3664,
     },
     ["WARRIOR_ARMS_RAID"] = {
-        ["crit"] = -0.1701,
-        ["hit"] = -0.2244,
+        ["crit"] = -0.1711,
+        ["hit"] = -0.2133,
     },
     ["WARRIOR_FURY_RAID"] = {
         ["crit"] = -0.1001,
