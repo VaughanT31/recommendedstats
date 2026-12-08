@@ -1,4 +1,4 @@
--- GENERATED 2026-12-07 - do not hand-edit
+-- GENERATED 2026-12-08 - do not hand-edit
 RecommendedStatsData_StatWeights = {
     ["DEATHKNIGHT_BLOOD_RAID"] = {
         ["haste"] = -0.4429,

@@ -1,4 +1,4 @@
--- GENERATED 2026-12-07 - do not hand-edit
+-- GENERATED 2026-12-08 - do not hand-edit
 if (C_Seasons and C_Seasons.GetActiveSeason and C_Seasons.GetActiveSeason() == ((Enum and Enum.SeasonID and Enum.SeasonID.SeasonOfDiscovery) or 2)) then return end
 RecommendedStatsData_Talents = {
     ["DRUID_BALANCE_RAID"] = {
@@ -10,7 +10,7 @@ RecommendedStatsData_Talents = {
                     0,
                     16,
                 },
-                ["pct"] = 45,
+                ["pct"] = 50,
             },
             {
                 ["split"] = {
@@ -18,7 +18,7 @@ RecommendedStatsData_Talents = {
                     0,
                     14,
                 },
-                ["pct"] = 35,
+                ["pct"] = 30,
             },
             {
                 ["split"] = {
@@ -32,7 +32,7 @@ RecommendedStatsData_Talents = {
         ["median"] = {
             37,
             0,
-            14,
+            16,
         },
     },
     ["DRUID_FERAL_RAID"] = {
@@ -352,7 +352,7 @@ RecommendedStatsData_Talents = {
         },
     },
     ["PRIEST_HOLY_RAID"] = {
-        ["n"] = 18,
+        ["n"] = 16,
         ["builds"] = {
             {
                 ["split"] = {
@@ -360,7 +360,7 @@ RecommendedStatsData_Talents = {
                     30,
                     0,
                 },
-                ["pct"] = 78,
+                ["pct"] = 75,
             },
             {
                 ["split"] = {
@@ -368,15 +368,7 @@ RecommendedStatsData_Talents = {
                     32,
                     0,
                 },
-                ["pct"] = 17,
-            },
-            {
-                ["split"] = {
-                    18,
-                    33,
-                    0,
-                },
-                ["pct"] = 6,
+                ["pct"] = 25,
             },
         },
         ["median"] = {
@@ -386,7 +378,7 @@ RecommendedStatsData_Talents = {
         },
     },
     ["PRIEST_DISCIPLINE_RAID"] = {
-        ["n"] = 4,
+        ["n"] = 6,
         ["builds"] = {
             {
                 ["split"] = {
@@ -394,7 +386,7 @@ RecommendedStatsData_Talents = {
                     20,
                     0,
                 },
-                ["pct"] = 75,
+                ["pct"] = 83,
             },
             {
                 ["split"] = {
@@ -402,7 +394,7 @@ RecommendedStatsData_Talents = {
                     19,
                     0,
                 },
-                ["pct"] = 25,
+                ["pct"] = 17,
             },
         },
         ["median"] = {
