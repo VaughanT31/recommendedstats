@@ -1,4 +1,4 @@
--- GENERATED 2026-12-08 - do not hand-edit
+-- GENERATED 2026-12-09 - do not hand-edit
 RecommendedStatsData_Targets = {
     ["DRUID_BALANCE_RAID"] = {
         ["crit"] = 324,
@@ -37,10 +37,10 @@ RecommendedStatsData_Targets = {
         ["hitHigh"] = 142,
     },
     ["HUNTER_SURVIVAL_RAID"] = {
-        ["crit"] = 230,
+        ["crit"] = 238,
         ["critHigh"] = 269,
         ["hit"] = 58,
-        ["hitHigh"] = 83,
+        ["hitHigh"] = 82,
     },
     ["MAGE_ARCANE_RAID"] = {
         ["crit"] = 391,
@@ -51,12 +51,12 @@ RecommendedStatsData_Targets = {
         ["hasteHigh"] = 146,
     },
     ["MAGE_FIRE_RAID"] = {
-        ["crit"] = 356,
+        ["crit"] = 355,
         ["critHigh"] = 431,
-        ["hit"] = 149,
+        ["hit"] = 151,
         ["hitHigh"] = 170,
         ["haste"] = 61,
-        ["hasteHigh"] = 113,
+        ["hasteHigh"] = 108,
     },
     ["MAGE_FROST_RAID"] = {
         ["crit"] = 342,
@@ -141,9 +141,9 @@ RecommendedStatsData_Targets = {
         ["hasteHigh"] = 267,
     },
     ["WARLOCK_AFFLICTION_RAID"] = {
-        ["crit"] = 346,
+        ["crit"] = 339,
         ["critHigh"] = 371,
-        ["hit"] = 178,
+        ["hit"] = 180,
         ["hitHigh"] = 202,
         ["haste"] = 83,
         ["hasteHigh"] = 163,
@@ -151,7 +151,7 @@ RecommendedStatsData_Targets = {
     ["WARLOCK_DEMONOLOGY_RAID"] = {
         ["crit"] = 322,
         ["critHigh"] = 361,
-        ["hit"] = 186,
+        ["hit"] = 188,
         ["hitHigh"] = 215,
         ["haste"] = 59,
         ["hasteHigh"] = 171,
