@@ -10,7 +10,7 @@ One download works on every version: it loads the right data for your client by 
 | **MoP Classic** (beta) | Haste, Crit and Mastery targets, Hit and Expertise caps, BiS, talents and glyphs |
 | **TBC Anniversary** (beta) | Crit, Hit and Haste targets, BiS with the ranged slot, talent splits |
 | **Classic Era and Season of Discovery** (beta) | Hit and Crit from gear, BiS, talent splits |
-| **WoW Forever** | Coming soon |
+| **WoW Forever** (beta) | Crit and Haste targets, BiS with the ranged slot, talent splits |
 
 The Classic versions are raid only and don't have the Priorities window yet.
 

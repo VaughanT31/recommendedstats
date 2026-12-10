@@ -8,7 +8,6 @@ RecommendedStatsData_RaidDifficulty = {
     ["HUNTER_MARKSMANSHIP_RAID"] = "normal",
     ["HUNTER_SURVIVAL_RAID"] = "normal",
     ["MAGE_ARCANE_RAID"] = "normal",
-    ["MAGE_FIRE_RAID"] = "normal",
     ["MAGE_FROST_RAID"] = "normal",
     ["PALADIN_HOLY_RAID"] = "normal",
     ["PALADIN_PROTECTION_RAID"] = "normal",
@@ -28,4 +27,5 @@ RecommendedStatsData_RaidDifficulty = {
     ["WARRIOR_ARMS_RAID"] = "normal",
     ["WARRIOR_FURY_RAID"] = "normal",
     ["WARRIOR_PROTECTION_RAID"] = "normal",
+    ["MAGE_FIRE_RAID"] = "normal",
 }

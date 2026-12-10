@@ -50,14 +50,6 @@ RecommendedStatsData_Targets = {
         ["haste"] = 89,
         ["hasteHigh"] = 146,
     },
-    ["MAGE_FIRE_RAID"] = {
-        ["crit"] = 355,
-        ["critHigh"] = 431,
-        ["hit"] = 155,
-        ["hitHigh"] = 170,
-        ["haste"] = 77,
-        ["hasteHigh"] = 108,
-    },
     ["MAGE_FROST_RAID"] = {
         ["crit"] = 342,
         ["critHigh"] = 407,
@@ -181,5 +173,13 @@ RecommendedStatsData_Targets = {
         ["critHigh"] = 335,
         ["hit"] = 98,
         ["hitHigh"] = 108,
+    },
+    ["MAGE_FIRE_RAID"] = {
+        ["crit"] = 355,
+        ["critHigh"] = 431,
+        ["hit"] = 155,
+        ["hitHigh"] = 170,
+        ["haste"] = 77,
+        ["hasteHigh"] = 108,
     },
 }

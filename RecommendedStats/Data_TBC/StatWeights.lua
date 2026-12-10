@@ -33,11 +33,6 @@ RecommendedStatsData_StatWeights = {
         ["hit"] = -0.2645,
         ["haste"] = -0.5765,
     },
-    ["MAGE_FIRE_RAID"] = {
-        ["crit"] = -0.1387,
-        ["hit"] = -0.1342,
-        ["haste"] = -0.3499,
-    },
     ["MAGE_FROST_RAID"] = {
         ["crit"] = -0.1421,
         ["hit"] = -0.1598,
@@ -118,5 +113,10 @@ RecommendedStatsData_StatWeights = {
     ["WARRIOR_PROTECTION_RAID"] = {
         ["crit"] = -0.1317,
         ["hit"] = -0.0815,
+    },
+    ["MAGE_FIRE_RAID"] = {
+        ["crit"] = -0.1387,
+        ["hit"] = -0.1342,
+        ["haste"] = -0.3499,
     },
 }

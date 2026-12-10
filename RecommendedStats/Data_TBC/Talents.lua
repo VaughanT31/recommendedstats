@@ -216,40 +216,6 @@ RecommendedStatsData_Talents = {
             21,
         },
     },
-    ["MAGE_FIRE_RAID"] = {
-        ["n"] = 20,
-        ["builds"] = {
-            {
-                ["split"] = {
-                    2,
-                    48,
-                    11,
-                },
-                ["pct"] = 65,
-            },
-            {
-                ["split"] = {
-                    0,
-                    40,
-                    21,
-                },
-                ["pct"] = 15,
-            },
-            {
-                ["split"] = {
-                    0,
-                    50,
-                    11,
-                },
-                ["pct"] = 5,
-            },
-        },
-        ["median"] = {
-            2,
-            48,
-            11,
-        },
-    },
     ["MAGE_FROST_RAID"] = {
         ["n"] = 20,
         ["builds"] = {
@@ -790,6 +756,40 @@ RecommendedStatsData_Talents = {
             17,
             3,
             41,
+        },
+    },
+    ["MAGE_FIRE_RAID"] = {
+        ["n"] = 20,
+        ["builds"] = {
+            {
+                ["split"] = {
+                    2,
+                    48,
+                    11,
+                },
+                ["pct"] = 65,
+            },
+            {
+                ["split"] = {
+                    0,
+                    40,
+                    21,
+                },
+                ["pct"] = 15,
+            },
+            {
+                ["split"] = {
+                    0,
+                    50,
+                    11,
+                },
+                ["pct"] = 5,
+            },
+        },
+        ["median"] = {
+            2,
+            48,
+            11,
         },
     },
 }

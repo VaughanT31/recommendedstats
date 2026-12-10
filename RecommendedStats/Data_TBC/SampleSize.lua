@@ -8,7 +8,6 @@ RecommendedStatsData_SampleSize = {
     ["HUNTER_MARKSMANSHIP_RAID"] = 20,
     ["HUNTER_SURVIVAL_RAID"] = 20,
     ["MAGE_ARCANE_RAID"] = 20,
-    ["MAGE_FIRE_RAID"] = 20,
     ["MAGE_FROST_RAID"] = 20,
     ["PALADIN_HOLY_RAID"] = 20,
     ["PALADIN_PROTECTION_RAID"] = 20,
@@ -28,4 +27,5 @@ RecommendedStatsData_SampleSize = {
     ["WARRIOR_ARMS_RAID"] = 20,
     ["WARRIOR_FURY_RAID"] = 20,
     ["WARRIOR_PROTECTION_RAID"] = 20,
+    ["MAGE_FIRE_RAID"] = 20,
 }

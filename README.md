@@ -16,7 +16,7 @@ One download works on every version: the addon loads the right data for your cli
 | <img src="docs/mop-icon-128.webp" width="40" alt=""> | MoP Classic | Beta: Haste, Crit and Mastery targets, Hit and Expertise caps, BiS, talents and glyphs |
 | <img src="docs/tbc-icon-128.webp" width="40" alt=""> | TBC Anniversary | Beta: Crit, Hit and Haste targets, BiS with the ranged slot, talent splits |
 | <img src="docs/classic-icon-128.webp" width="40" alt=""> | Classic Era and Season of Discovery | Beta: Hit and Crit from gear, BiS, talent splits |
-| <img src="docs/forever-icon-128.webp" width="40" alt=""> | WoW Forever | Coming soon |
+| <img src="docs/forever-icon-128.webp" width="40" alt=""> | WoW Forever | Beta: Crit and Haste targets, BiS with the ranged slot, talent splits |
 
 The Classic versions are raid only and have no Priorities window yet.
 
