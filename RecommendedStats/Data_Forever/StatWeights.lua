@@ -4,7 +4,7 @@ RecommendedStatsData_StatWeights = {
         ["crit"] = -0.4049,
     },
     ["DRUID_FERAL_RAID"] = {
-        ["crit"] = -0.2856,
+        ["crit"] = -0.2938,
     },
     ["DRUID_GUARDIAN_RAID"] = {},
     ["DRUID_RESTORATION_RAID"] = {},
@@ -12,7 +12,7 @@ RecommendedStatsData_StatWeights = {
         ["crit"] = -0.1827,
     },
     ["HUNTER_MARKSMANSHIP_RAID"] = {
-        ["crit"] = -0.1821,
+        ["crit"] = -0.1844,
     },
     ["HUNTER_SURVIVAL_RAID"] = {
         ["crit"] = -0.2189,
@@ -27,7 +27,7 @@ RecommendedStatsData_StatWeights = {
         ["crit"] = -0.316,
     },
     ["PALADIN_HOLY_RAID"] = {
-        ["crit"] = -0.5562,
+        ["crit"] = -0.5408,
     },
     ["PALADIN_PROTECTION_RAID"] = {
         ["crit"] = -1.3041,
@@ -42,7 +42,7 @@ RecommendedStatsData_StatWeights = {
         ["crit"] = -0.8516,
     },
     ["PRIEST_SHADOW_RAID"] = {
-        ["crit"] = -0.6364,
+        ["crit"] = -0.7134,
     },
     ["ROGUE_ASSASSINATION_RAID"] = {
         ["crit"] = -0.171,

@@ -6,7 +6,7 @@ RecommendedStatsData_Targets = {
     },
     ["DRUID_FERAL_RAID"] = {
         ["crit"] = 77,
-        ["critHigh"] = 77,
+        ["critHigh"] = 91,
     },
     ["DRUID_GUARDIAN_RAID"] = {},
     ["DRUID_RESTORATION_RAID"] = {},
