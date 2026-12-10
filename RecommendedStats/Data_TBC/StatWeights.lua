@@ -1,13 +1,13 @@
--- GENERATED 2026-12-09 - do not hand-edit
+-- GENERATED 2026-12-10 - do not hand-edit
 RecommendedStatsData_StatWeights = {
     ["DRUID_BALANCE_RAID"] = {
-        ["crit"] = -0.0833,
-        ["hit"] = -0.1532,
-        ["haste"] = -0.3547,
+        ["crit"] = -0.086,
+        ["hit"] = -0.1045,
+        ["haste"] = -0.3372,
     },
     ["DRUID_FERAL_RAID"] = {
-        ["crit"] = -0.1097,
-        ["hit"] = -0.0993,
+        ["crit"] = -0.1138,
+        ["hit"] = -0.0991,
     },
     ["DRUID_GUARDIAN_RAID"] = {
         ["crit"] = -0.1639,
@@ -17,16 +17,16 @@ RecommendedStatsData_StatWeights = {
         ["haste"] = -0.5135,
     },
     ["HUNTER_BEASTMASTERY_RAID"] = {
-        ["crit"] = -0.1324,
-        ["hit"] = -0.0833,
+        ["crit"] = -0.1325,
+        ["hit"] = -0.0847,
     },
     ["HUNTER_MARKSMANSHIP_RAID"] = {
         ["crit"] = -0.2157,
         ["hit"] = -0.2002,
     },
     ["HUNTER_SURVIVAL_RAID"] = {
-        ["crit"] = -0.1742,
-        ["hit"] = -0.243,
+        ["crit"] = -0.1747,
+        ["hit"] = -0.2353,
     },
     ["MAGE_ARCANE_RAID"] = {
         ["crit"] = -0.1043,
@@ -34,9 +34,9 @@ RecommendedStatsData_StatWeights = {
         ["haste"] = -0.5765,
     },
     ["MAGE_FIRE_RAID"] = {
-        ["crit"] = -0.142,
-        ["hit"] = -0.133,
-        ["haste"] = -0.3847,
+        ["crit"] = -0.1387,
+        ["hit"] = -0.1342,
+        ["haste"] = -0.3499,
     },
     ["MAGE_FROST_RAID"] = {
         ["crit"] = -0.1421,
@@ -79,14 +79,14 @@ RecommendedStatsData_StatWeights = {
         ["hit"] = -0.1972,
     },
     ["SHAMAN_ELEMENTAL_RAID"] = {
-        ["crit"] = -0.1076,
-        ["hit"] = -0.2041,
-        ["haste"] = -0.4073,
+        ["crit"] = -0.1121,
+        ["hit"] = -0.2036,
+        ["haste"] = -0.3947,
     },
     ["SHAMAN_ENHANCEMENT_RAID"] = {
-        ["crit"] = -0.153,
-        ["hit"] = -0.1711,
-        ["haste"] = -0.4888,
+        ["crit"] = -0.1538,
+        ["hit"] = -0.1641,
+        ["haste"] = -0.4556,
     },
     ["SHAMAN_RESTORATION_RAID"] = {
         ["crit"] = -1.0566,

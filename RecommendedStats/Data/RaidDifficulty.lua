@@ -1,4 +1,4 @@
--- GENERATED 2026-12-09 - do not hand-edit
+-- GENERATED 2026-12-10 - do not hand-edit
 RecommendedStatsData_RaidDifficulty = {
     ["SHAMAN_ENHANCEMENT_RAID"] = "mythic",
     ["MONK_MISTWEAVER_RAID"] = "mythic",

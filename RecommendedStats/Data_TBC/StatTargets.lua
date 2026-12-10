@@ -1,11 +1,11 @@
--- GENERATED 2026-12-09 - do not hand-edit
+-- GENERATED 2026-12-10 - do not hand-edit
 RecommendedStatsData_Targets = {
     ["DRUID_BALANCE_RAID"] = {
-        ["crit"] = 324,
+        ["crit"] = 325,
         ["critHigh"] = 353,
-        ["hit"] = 129,
-        ["hitHigh"] = 141,
-        ["haste"] = 137,
+        ["hit"] = 127,
+        ["hitHigh"] = 137,
+        ["haste"] = 139,
         ["hasteHigh"] = 190,
     },
     ["DRUID_FERAL_RAID"] = {
@@ -25,7 +25,7 @@ RecommendedStatsData_Targets = {
         ["hasteHigh"] = 217,
     },
     ["HUNTER_BEASTMASTERY_RAID"] = {
-        ["crit"] = 323,
+        ["crit"] = 329,
         ["critHigh"] = 362,
         ["hit"] = 99,
         ["hitHigh"] = 115,
@@ -39,8 +39,8 @@ RecommendedStatsData_Targets = {
     ["HUNTER_SURVIVAL_RAID"] = {
         ["crit"] = 238,
         ["critHigh"] = 269,
-        ["hit"] = 58,
-        ["hitHigh"] = 82,
+        ["hit"] = 52,
+        ["hitHigh"] = 75,
     },
     ["MAGE_ARCANE_RAID"] = {
         ["crit"] = 391,
@@ -53,9 +53,9 @@ RecommendedStatsData_Targets = {
     ["MAGE_FIRE_RAID"] = {
         ["crit"] = 355,
         ["critHigh"] = 431,
-        ["hit"] = 151,
+        ["hit"] = 155,
         ["hitHigh"] = 170,
-        ["haste"] = 61,
+        ["haste"] = 77,
         ["hasteHigh"] = 108,
     },
     ["MAGE_FROST_RAID"] = {
@@ -119,18 +119,18 @@ RecommendedStatsData_Targets = {
         ["hitHigh"] = 315,
     },
     ["SHAMAN_ELEMENTAL_RAID"] = {
-        ["crit"] = 400,
+        ["crit"] = 385,
         ["critHigh"] = 458,
         ["hit"] = 102,
         ["hitHigh"] = 131,
-        ["haste"] = 145,
-        ["hasteHigh"] = 190,
+        ["haste"] = 151,
+        ["hasteHigh"] = 194,
     },
     ["SHAMAN_ENHANCEMENT_RAID"] = {
-        ["crit"] = 268,
+        ["crit"] = 275,
         ["critHigh"] = 316,
-        ["hit"] = 179,
-        ["hitHigh"] = 199,
+        ["hit"] = 171,
+        ["hitHigh"] = 194,
         ["haste"] = 64,
         ["hasteHigh"] = 102,
     },
