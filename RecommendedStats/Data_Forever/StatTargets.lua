@@ -1,18 +1,21 @@
--- GENERATED 2026-12-10 - do not hand-edit
+-- GENERATED 2026-12-11 - do not hand-edit
 RecommendedStatsData_Targets = {
     ["DRUID_BALANCE_RAID"] = {
-        ["crit"] = 49,
-        ["critHigh"] = 63,
+        ["crit"] = 42,
+        ["critHigh"] = 56,
     },
     ["DRUID_FERAL_RAID"] = {
         ["crit"] = 77,
-        ["critHigh"] = 91,
+        ["critHigh"] = 77,
     },
-    ["DRUID_GUARDIAN_RAID"] = {},
+    ["DRUID_GUARDIAN_RAID"] = {
+        ["crit"] = 14,
+        ["critHigh"] = 42,
+    },
     ["DRUID_RESTORATION_RAID"] = {},
     ["HUNTER_BEASTMASTERY_RAID"] = {
         ["crit"] = 84,
-        ["critHigh"] = 91,
+        ["critHigh"] = 84,
     },
     ["HUNTER_MARKSMANSHIP_RAID"] = {
         ["crit"] = 84,
@@ -35,8 +38,8 @@ RecommendedStatsData_Targets = {
         ["critHigh"] = 56,
     },
     ["PALADIN_HOLY_RAID"] = {
-        ["crit"] = 28,
-        ["critHigh"] = 42,
+        ["crit"] = 14,
+        ["critHigh"] = 28,
     },
     ["PALADIN_PROTECTION_RAID"] = {
         ["crit"] = 14,
@@ -56,15 +59,15 @@ RecommendedStatsData_Targets = {
     },
     ["PRIEST_SHADOW_RAID"] = {
         ["crit"] = 28,
-        ["critHigh"] = 49,
+        ["critHigh"] = 56,
     },
     ["ROGUE_ASSASSINATION_RAID"] = {
-        ["crit"] = 84,
+        ["crit"] = 98,
         ["critHigh"] = 105,
     },
     ["ROGUE_COMBAT_RAID"] = {
         ["crit"] = 84,
-        ["critHigh"] = 98,
+        ["critHigh"] = 105,
     },
     ["ROGUE_SUBTLETY_RAID"] = {
         ["crit"] = 98,
@@ -72,19 +75,19 @@ RecommendedStatsData_Targets = {
     },
     ["SHAMAN_ELEMENTAL_RAID"] = {
         ["crit"] = 42,
-        ["critHigh"] = 56,
+        ["critHigh"] = 49,
     },
     ["SHAMAN_ENHANCEMENT_RAID"] = {
-        ["crit"] = 84,
-        ["critHigh"] = 98,
+        ["crit"] = 91,
+        ["critHigh"] = 105,
     },
     ["SHAMAN_RESTORATION_RAID"] = {
         ["crit"] = 14,
         ["critHigh"] = 35,
     },
     ["WARLOCK_AFFLICTION_RAID"] = {
-        ["crit"] = 21,
-        ["critHigh"] = 42,
+        ["crit"] = 28,
+        ["critHigh"] = 49,
     },
     ["WARLOCK_DEMONOLOGY_RAID"] = {
         ["crit"] = 14,
@@ -95,15 +98,15 @@ RecommendedStatsData_Targets = {
         ["critHigh"] = 28,
     },
     ["WARRIOR_ARMS_RAID"] = {
-        ["crit"] = 105,
+        ["crit"] = 112,
         ["critHigh"] = 126,
     },
     ["WARRIOR_FURY_RAID"] = {
         ["crit"] = 133,
-        ["critHigh"] = 147,
+        ["critHigh"] = 140,
     },
     ["WARRIOR_PROTECTION_RAID"] = {
-        ["crit"] = 28,
+        ["crit"] = 35,
         ["critHigh"] = 56,
     },
 }

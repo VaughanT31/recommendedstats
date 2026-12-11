@@ -1,4 +1,4 @@
--- GENERATED 2026-12-10 - do not hand-edit
+-- GENERATED 2026-12-11 - do not hand-edit
 RecommendedStatsData_SampleSize = {
     ["DRUID_BALANCE_RAID"] = 20,
     ["DRUID_FERAL_RAID"] = 20,
@@ -8,6 +8,7 @@ RecommendedStatsData_SampleSize = {
     ["HUNTER_MARKSMANSHIP_RAID"] = 20,
     ["HUNTER_SURVIVAL_RAID"] = 20,
     ["MAGE_ARCANE_RAID"] = 20,
+    ["MAGE_FIRE_RAID"] = 20,
     ["MAGE_FROST_RAID"] = 20,
     ["PALADIN_HOLY_RAID"] = 20,
     ["PALADIN_PROTECTION_RAID"] = 20,
@@ -27,5 +28,4 @@ RecommendedStatsData_SampleSize = {
     ["WARRIOR_ARMS_RAID"] = 20,
     ["WARRIOR_FURY_RAID"] = 20,
     ["WARRIOR_PROTECTION_RAID"] = 20,
-    ["MAGE_FIRE_RAID"] = 20,
 }
