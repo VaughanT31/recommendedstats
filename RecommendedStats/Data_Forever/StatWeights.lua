@@ -1,41 +1,41 @@
--- GENERATED 2026-12-11 - do not hand-edit
+-- GENERATED 2026-12-12 - do not hand-edit
 RecommendedStatsData_StatWeights = {
     ["DRUID_BALANCE_RAID"] = {
-        ["crit"] = -0.2256,
+        ["crit"] = -0.2821,
     },
     ["DRUID_FERAL_RAID"] = {
-        ["crit"] = -0.2294,
+        ["crit"] = -0.2139,
     },
     ["DRUID_GUARDIAN_RAID"] = {
-        ["crit"] = -1,
+        ["crit"] = -1.0773,
     },
     ["DRUID_RESTORATION_RAID"] = {},
     ["HUNTER_BEASTMASTERY_RAID"] = {
-        ["crit"] = -0.2467,
+        ["crit"] = -0.2623,
     },
     ["HUNTER_MARKSMANSHIP_RAID"] = {
-        ["crit"] = -0.2067,
+        ["crit"] = -0.2394,
     },
     ["HUNTER_SURVIVAL_RAID"] = {
-        ["crit"] = -0.2049,
+        ["crit"] = -0.224,
     },
     ["MAGE_ARCANE_RAID"] = {
-        ["crit"] = -0.1439,
+        ["crit"] = -0.1542,
     },
     ["MAGE_FIRE_RAID"] = {
-        ["crit"] = -0.4157,
+        ["crit"] = -0.4116,
     },
     ["MAGE_FROST_RAID"] = {
-        ["crit"] = -0.2739,
+        ["crit"] = -0.2904,
     },
     ["PALADIN_HOLY_RAID"] = {
-        ["crit"] = -0.7558,
+        ["crit"] = -0.7732,
     },
     ["PALADIN_PROTECTION_RAID"] = {
-        ["crit"] = -1.0656,
+        ["crit"] = -1.085,
     },
     ["PALADIN_RETRIBUTION_RAID"] = {
-        ["crit"] = -0.2547,
+        ["crit"] = -0.2467,
     },
     ["PRIEST_DISCIPLINE_RAID"] = {
         ["crit"] = -0.9402,
@@ -44,42 +44,42 @@ RecommendedStatsData_StatWeights = {
         ["crit"] = -0.8515,
     },
     ["PRIEST_SHADOW_RAID"] = {
-        ["crit"] = -0.8551,
+        ["crit"] = -0.7194,
     },
     ["ROGUE_ASSASSINATION_RAID"] = {
-        ["crit"] = -0.0918,
+        ["crit"] = -0.1381,
     },
     ["ROGUE_COMBAT_RAID"] = {
         ["crit"] = -0.214,
     },
     ["ROGUE_SUBTLETY_RAID"] = {
-        ["crit"] = -0.1167,
+        ["crit"] = -0.1171,
     },
     ["SHAMAN_ELEMENTAL_RAID"] = {
-        ["crit"] = -0.3211,
+        ["crit"] = -0.33,
     },
     ["SHAMAN_ENHANCEMENT_RAID"] = {
-        ["crit"] = -0.1898,
+        ["crit"] = -0.2074,
     },
     ["SHAMAN_RESTORATION_RAID"] = {
-        ["crit"] = -1.1896,
+        ["crit"] = -1.2988,
     },
     ["WARLOCK_AFFLICTION_RAID"] = {
-        ["crit"] = -0.4972,
+        ["crit"] = -0.4556,
     },
     ["WARLOCK_DEMONOLOGY_RAID"] = {
-        ["crit"] = -0.8086,
+        ["crit"] = -0.7394,
     },
     ["WARLOCK_DESTRUCTION_RAID"] = {
-        ["crit"] = -0.9023,
+        ["crit"] = -0.9098,
     },
     ["WARRIOR_ARMS_RAID"] = {
-        ["crit"] = -0.2711,
+        ["crit"] = -0.2702,
     },
     ["WARRIOR_FURY_RAID"] = {
-        ["crit"] = -0.0673,
+        ["crit"] = -0.0641,
     },
     ["WARRIOR_PROTECTION_RAID"] = {
-        ["crit"] = -0.5348,
+        ["crit"] = -0.6099,
     },
 }

@@ -1,4 +1,4 @@
--- GENERATED 2026-12-11 - do not hand-edit
+-- GENERATED 2026-12-12 - do not hand-edit
 RecommendedStatsData_StatWeights = {
     ["DRUID_BALANCE_RAID"] = {
         ["crit"] = -0.086,
@@ -62,9 +62,9 @@ RecommendedStatsData_StatWeights = {
         ["haste"] = -0.5998,
     },
     ["PRIEST_SHADOW_RAID"] = {
-        ["crit"] = -0.2067,
-        ["hit"] = -0.1661,
-        ["haste"] = -0.5641,
+        ["crit"] = -0.2057,
+        ["hit"] = -0.1679,
+        ["haste"] = -0.6226,
     },
     ["ROGUE_ASSASSINATION_RAID"] = {
         ["crit"] = -0.1489,
@@ -79,9 +79,9 @@ RecommendedStatsData_StatWeights = {
         ["hit"] = -0.1972,
     },
     ["SHAMAN_ELEMENTAL_RAID"] = {
-        ["crit"] = -0.1121,
-        ["hit"] = -0.2036,
-        ["haste"] = -0.3947,
+        ["crit"] = -0.112,
+        ["hit"] = -0.1993,
+        ["haste"] = -0.3504,
     },
     ["SHAMAN_ENHANCEMENT_RAID"] = {
         ["crit"] = -0.1459,
@@ -98,9 +98,9 @@ RecommendedStatsData_StatWeights = {
         ["haste"] = -0.4254,
     },
     ["WARLOCK_DEMONOLOGY_RAID"] = {
-        ["crit"] = -0.1231,
-        ["hit"] = -0.1036,
-        ["haste"] = -0.7835,
+        ["crit"] = -0.1158,
+        ["hit"] = -0.1068,
+        ["haste"] = -0.7909,
     },
     ["WARLOCK_DESTRUCTION_RAID"] = {
         ["crit"] = -0.0981,

@@ -1,4 +1,4 @@
--- GENERATED 2026-12-11 - do not hand-edit
+-- GENERATED 2026-12-12 - do not hand-edit
 RecommendedStatsData_Talents = {
     ["DEATHKNIGHT_BLOOD_RAID"] = {
         ["n"] = 20,
@@ -1733,19 +1733,19 @@ RecommendedStatsData_Talents = {
             },
             {
                 ["spellID"] = 56819,
-                ["pct"] = 50,
-            },
-            {
-                ["spellID"] = 58032,
                 ["pct"] = 45,
             },
             {
                 ["spellID"] = 58027,
-                ["pct"] = 35,
+                ["pct"] = 40,
+            },
+            {
+                ["spellID"] = 58032,
+                ["pct"] = 40,
             },
             {
                 ["spellID"] = 56811,
-                ["pct"] = 25,
+                ["pct"] = 30,
             },
         },
     },
@@ -2318,21 +2318,21 @@ RecommendedStatsData_Talents = {
             },
             {
                 ["spellID"] = 55694,
-                ["pct"] = 95,
-                ["altSpellID"] = 103840,
+                ["pct"] = 90,
+                ["altSpellID"] = 29838,
                 ["altPct"] = 5,
             },
             {
                 ["spellID"] = 102060,
-                ["pct"] = 95,
+                ["pct"] = 90,
                 ["altSpellID"] = 12323,
-                ["altPct"] = 5,
+                ["altPct"] = 10,
             },
             {
                 ["spellID"] = 118000,
-                ["pct"] = 75,
+                ["pct"] = 70,
                 ["altSpellID"] = 46968,
-                ["altPct"] = 20,
+                ["altPct"] = 25,
             },
             {
                 ["spellID"] = 114030,
@@ -2340,7 +2340,9 @@ RecommendedStatsData_Talents = {
             },
             {
                 ["spellID"] = 12292,
-                ["pct"] = 100,
+                ["pct"] = 95,
+                ["altSpellID"] = 107574,
+                ["altPct"] = 5,
             },
         },
         ["glyphs"] = {
@@ -2362,19 +2364,19 @@ RecommendedStatsData_Talents = {
             },
             {
                 ["spellID"] = 58356,
-                ["pct"] = 40,
+                ["pct"] = 35,
+            },
+            {
+                ["spellID"] = 115946,
+                ["pct"] = 35,
             },
             {
                 ["spellID"] = 122013,
                 ["pct"] = 35,
             },
             {
-                ["spellID"] = 115946,
-                ["pct"] = 30,
-            },
-            {
                 ["spellID"] = 123779,
-                ["pct"] = 25,
+                ["pct"] = 30,
             },
         },
     },

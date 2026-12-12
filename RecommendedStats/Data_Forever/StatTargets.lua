@@ -1,4 +1,4 @@
--- GENERATED 2026-12-11 - do not hand-edit
+-- GENERATED 2026-12-12 - do not hand-edit
 RecommendedStatsData_Targets = {
     ["DRUID_BALANCE_RAID"] = {
         ["crit"] = 42,
@@ -31,19 +31,19 @@ RecommendedStatsData_Targets = {
     },
     ["MAGE_FIRE_RAID"] = {
         ["crit"] = 42,
-        ["critHigh"] = 56,
+        ["critHigh"] = 49,
     },
     ["MAGE_FROST_RAID"] = {
         ["crit"] = 42,
         ["critHigh"] = 56,
     },
     ["PALADIN_HOLY_RAID"] = {
-        ["crit"] = 14,
-        ["critHigh"] = 28,
+        ["crit"] = 21,
+        ["critHigh"] = 35,
     },
     ["PALADIN_PROTECTION_RAID"] = {
         ["crit"] = 14,
-        ["critHigh"] = 49,
+        ["critHigh"] = 28,
     },
     ["PALADIN_RETRIBUTION_RAID"] = {
         ["crit"] = 70,
@@ -70,7 +70,7 @@ RecommendedStatsData_Targets = {
         ["critHigh"] = 105,
     },
     ["ROGUE_SUBTLETY_RAID"] = {
-        ["crit"] = 98,
+        ["crit"] = 84,
         ["critHigh"] = 105,
     },
     ["SHAMAN_ELEMENTAL_RAID"] = {
@@ -78,15 +78,15 @@ RecommendedStatsData_Targets = {
         ["critHigh"] = 49,
     },
     ["SHAMAN_ENHANCEMENT_RAID"] = {
-        ["crit"] = 91,
-        ["critHigh"] = 105,
+        ["crit"] = 84,
+        ["critHigh"] = 98,
     },
     ["SHAMAN_RESTORATION_RAID"] = {
-        ["crit"] = 14,
+        ["crit"] = 7,
         ["critHigh"] = 35,
     },
     ["WARLOCK_AFFLICTION_RAID"] = {
-        ["crit"] = 28,
+        ["crit"] = 35,
         ["critHigh"] = 49,
     },
     ["WARLOCK_DEMONOLOGY_RAID"] = {
@@ -95,10 +95,10 @@ RecommendedStatsData_Targets = {
     },
     ["WARLOCK_DESTRUCTION_RAID"] = {
         ["crit"] = 14,
-        ["critHigh"] = 28,
+        ["critHigh"] = 21,
     },
     ["WARRIOR_ARMS_RAID"] = {
-        ["crit"] = 112,
+        ["crit"] = 105,
         ["critHigh"] = 126,
     },
     ["WARRIOR_FURY_RAID"] = {
@@ -106,7 +106,7 @@ RecommendedStatsData_Targets = {
         ["critHigh"] = 140,
     },
     ["WARRIOR_PROTECTION_RAID"] = {
-        ["crit"] = 35,
+        ["crit"] = 28,
         ["critHigh"] = 56,
     },
 }
