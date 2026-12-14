@@ -1,4 +1,4 @@
--- GENERATED 2026-12-12 - do not hand-edit
+-- GENERATED 2026-12-14 - do not hand-edit
 RecommendedStatsData_Targets = {
     ["DEATHKNIGHT_BLOOD_RAID"] = {
         ["haste"] = 4642,
@@ -44,7 +44,7 @@ RecommendedStatsData_Targets = {
         ["haste"] = 10439,
         ["hasteHigh"] = 11565,
         ["crit"] = 21064,
-        ["critHigh"] = 29082,
+        ["critHigh"] = 29934,
         ["mastery"] = 1941,
         ["masteryHigh"] = 5212,
     },
@@ -94,13 +94,13 @@ RecommendedStatsData_Targets = {
         ["crit"] = 18277,
         ["critHigh"] = 18954,
         ["mastery"] = 13168,
-        ["masteryHigh"] = 15168,
+        ["masteryHigh"] = 14745,
     },
     ["MAGE_FROST_RAID"] = {
-        ["haste"] = 14267,
+        ["haste"] = 14289,
         ["hasteHigh"] = 15716,
         ["crit"] = 5594,
-        ["critHigh"] = 6418,
+        ["critHigh"] = 6361,
         ["mastery"] = 15195,
         ["masteryHigh"] = 17071,
     },
@@ -261,8 +261,8 @@ RecommendedStatsData_Targets = {
         ["hasteHigh"] = 2400,
         ["crit"] = 24042,
         ["critHigh"] = 24792,
-        ["mastery"] = 16129,
-        ["masteryHigh"] = 16939,
+        ["mastery"] = 16066,
+        ["masteryHigh"] = 16826,
     },
     ["WARRIOR_PROTECTION_RAID"] = {
         ["haste"] = 649,

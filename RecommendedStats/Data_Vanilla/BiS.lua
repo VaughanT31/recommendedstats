@@ -1,4 +1,4 @@
--- GENERATED 2026-12-12 - do not hand-edit
+-- GENERATED 2026-12-14 - do not hand-edit
 if (C_Seasons and C_Seasons.GetActiveSeason and C_Seasons.GetActiveSeason() == ((Enum and Enum.SeasonID and Enum.SeasonID.SeasonOfDiscovery) or 2)) then return end
 RecommendedStatsData_BiS = {
     ["DRUID_BALANCE_RAID"] = {
@@ -7,25 +7,25 @@ RecommendedStatsData_BiS = {
             ["pct"] = 100,
             ["ilvl"] = 83,
             ["enchantID"] = 2544,
-            ["enchantPct"] = 90,
+            ["enchantPct"] = 85,
             ["changedAt"] = "2000-01-01",
         },
         ["NECK"] = {
             ["itemID"] = 23057,
-            ["pct"] = 65,
+            ["pct"] = 60,
             ["ilvl"] = 92,
             ["altItemID"] = 21608,
-            ["altPct"] = 15,
+            ["altPct"] = 20,
             ["altIlvl"] = 81,
             ["changedAt"] = "2000-01-01",
         },
         ["SHOULDER"] = {
             ["itemID"] = 22983,
-            ["pct"] = 90,
+            ["pct"] = 95,
             ["ilvl"] = 83,
-            ["altItemID"] = 19370,
+            ["altItemID"] = 20686,
             ["altPct"] = 5,
-            ["altIlvl"] = 73,
+            ["altIlvl"] = 68,
             ["enchantID"] = 2721,
             ["enchantPct"] = 95,
             ["changedAt"] = "2000-01-01",
@@ -43,11 +43,11 @@ RecommendedStatsData_BiS = {
         },
         ["WAIST"] = {
             ["itemID"] = 22730,
-            ["pct"] = 75,
+            ["pct"] = 70,
             ["ilvl"] = 88,
-            ["altItemID"] = 19388,
+            ["altItemID"] = 11662,
             ["altPct"] = 10,
-            ["altIlvl"] = 77,
+            ["altIlvl"] = 54,
             ["changedAt"] = "2000-01-01",
         },
         ["LEGS"] = {
@@ -85,11 +85,11 @@ RecommendedStatsData_BiS = {
         },
         ["HANDS"] = {
             ["itemID"] = 21585,
-            ["pct"] = 85,
+            ["pct"] = 80,
             ["ilvl"] = 88,
-            ["altItemID"] = 19929,
-            ["altPct"] = 5,
-            ["altIlvl"] = 71,
+            ["altItemID"] = 21689,
+            ["altPct"] = 10,
+            ["altIlvl"] = 75,
             ["enchantID"] = 2617,
             ["enchantPct"] = 45,
             ["changedAt"] = "2000-01-01",
@@ -105,11 +105,11 @@ RecommendedStatsData_BiS = {
         },
         ["FINGER_2"] = {
             ["itemID"] = 23025,
-            ["pct"] = 60,
+            ["pct"] = 55,
             ["ilvl"] = 85,
-            ["altItemID"] = 21190,
+            ["altItemID"] = 19403,
             ["altPct"] = 5,
-            ["altIlvl"] = 66,
+            ["altIlvl"] = 75,
             ["changedAt"] = "2000-01-01",
         },
         ["TRINKET_1"] = {
@@ -117,13 +117,13 @@ RecommendedStatsData_BiS = {
             ["pct"] = 85,
             ["ilvl"] = 83,
             ["altItemID"] = 23207,
-            ["altPct"] = 45,
+            ["altPct"] = 50,
             ["altIlvl"] = 90,
             ["changedAt"] = "2000-01-01",
         },
         ["TRINKET_2"] = {
             ["itemID"] = 23046,
-            ["pct"] = 55,
+            ["pct"] = 50,
             ["ilvl"] = 90,
             ["altItemID"] = 18820,
             ["altPct"] = 5,
@@ -138,7 +138,7 @@ RecommendedStatsData_BiS = {
             ["altPct"] = 5,
             ["altIlvl"] = 88,
             ["enchantID"] = 1888,
-            ["enchantPct"] = 45,
+            ["enchantPct"] = 50,
             ["changedAt"] = "2000-01-01",
         },
         ["MAIN_HAND"] = {

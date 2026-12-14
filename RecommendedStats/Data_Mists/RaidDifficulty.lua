@@ -1,4 +1,4 @@
--- GENERATED 2026-12-12 - do not hand-edit
+-- GENERATED 2026-12-14 - do not hand-edit
 RecommendedStatsData_RaidDifficulty = {
     ["DEATHKNIGHT_BLOOD_RAID"] = "heroic",
     ["DEATHKNIGHT_FROST_RAID"] = "heroic",
