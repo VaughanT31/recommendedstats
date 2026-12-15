@@ -1,4 +1,4 @@
--- GENERATED 2026-12-14 - do not hand-edit
+-- GENERATED 2026-12-15 - do not hand-edit
 if (C_Seasons and C_Seasons.GetActiveSeason and C_Seasons.GetActiveSeason() == ((Enum and Enum.SeasonID and Enum.SeasonID.SeasonOfDiscovery) or 2)) then return end
 RecommendedStatsData_SampleSize = {
     ["DRUID_BALANCE_RAID"] = 20,
@@ -18,7 +18,7 @@ RecommendedStatsData_SampleSize = {
     ["ROGUE_COMBAT_RAID"] = 20,
     ["SHAMAN_ELEMENTAL_RAID"] = 20,
     ["SHAMAN_ENHANCEMENT_RAID"] = 20,
-    ["SHAMAN_RESTORATION_RAID"] = 19,
+    ["SHAMAN_RESTORATION_RAID"] = 18,
     ["WARLOCK_DESTRUCTION_RAID"] = 9,
     ["WARLOCK_DEMONOLOGY_RAID"] = 11,
     ["WARRIOR_FURY_RAID"] = 20,

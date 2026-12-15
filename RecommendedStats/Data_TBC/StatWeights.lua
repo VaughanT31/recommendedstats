@@ -1,4 +1,4 @@
--- GENERATED 2026-12-14 - do not hand-edit
+-- GENERATED 2026-12-15 - do not hand-edit
 RecommendedStatsData_StatWeights = {
     ["DRUID_BALANCE_RAID"] = {
         ["crit"] = -0.0843,
@@ -39,9 +39,9 @@ RecommendedStatsData_StatWeights = {
         ["haste"] = -0.405,
     },
     ["MAGE_FROST_RAID"] = {
-        ["crit"] = -0.1456,
-        ["hit"] = -0.1598,
-        ["haste"] = -0.6671,
+        ["crit"] = -0.1392,
+        ["hit"] = -0.1602,
+        ["haste"] = -0.6642,
     },
     ["PALADIN_HOLY_RAID"] = {
         ["crit"] = -0.2324,

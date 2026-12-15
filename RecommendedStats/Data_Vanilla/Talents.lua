@@ -1,4 +1,4 @@
--- GENERATED 2026-12-14 - do not hand-edit
+-- GENERATED 2026-12-15 - do not hand-edit
 if (C_Seasons and C_Seasons.GetActiveSeason and C_Seasons.GetActiveSeason() == ((Enum and Enum.SeasonID and Enum.SeasonID.SeasonOfDiscovery) or 2)) then return end
 RecommendedStatsData_Talents = {
     ["DRUID_BALANCE_RAID"] = {
@@ -498,7 +498,7 @@ RecommendedStatsData_Talents = {
         },
     },
     ["SHAMAN_ENHANCEMENT_RAID"] = {
-        ["n"] = 21,
+        ["n"] = 22,
         ["builds"] = {
             {
                 ["split"] = {
@@ -506,7 +506,7 @@ RecommendedStatsData_Talents = {
                     32,
                     14,
                 },
-                ["pct"] = 24,
+                ["pct"] = 23,
             },
             {
                 ["split"] = {
@@ -532,7 +532,7 @@ RecommendedStatsData_Talents = {
         },
     },
     ["SHAMAN_RESTORATION_RAID"] = {
-        ["n"] = 19,
+        ["n"] = 18,
         ["builds"] = {
             {
                 ["split"] = {
@@ -540,7 +540,7 @@ RecommendedStatsData_Talents = {
                     5,
                     46,
                 },
-                ["pct"] = 63,
+                ["pct"] = 67,
             },
             {
                 ["split"] = {
@@ -548,7 +548,7 @@ RecommendedStatsData_Talents = {
                     5,
                     38,
                 },
-                ["pct"] = 16,
+                ["pct"] = 17,
             },
             {
                 ["split"] = {
@@ -556,7 +556,7 @@ RecommendedStatsData_Talents = {
                     7,
                     36,
                 },
-                ["pct"] = 5,
+                ["pct"] = 6,
             },
         },
         ["median"] = {

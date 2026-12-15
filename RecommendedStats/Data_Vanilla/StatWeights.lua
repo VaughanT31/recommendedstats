@@ -1,4 +1,4 @@
--- GENERATED 2026-12-14 - do not hand-edit
+-- GENERATED 2026-12-15 - do not hand-edit
 if (C_Seasons and C_Seasons.GetActiveSeason and C_Seasons.GetActiveSeason() == ((Enum and Enum.SeasonID and Enum.SeasonID.SeasonOfDiscovery) or 2)) then return end
 RecommendedStatsData_StatWeights = {
     ["DRUID_BALANCE_RAID"] = {
@@ -23,8 +23,8 @@ RecommendedStatsData_StatWeights = {
         ["crit"] = -0.1453,
     },
     ["MAGE_ARCANE_RAID"] = {
-        ["hit"] = -0.1406,
-        ["crit"] = -0.1456,
+        ["hit"] = -0.1234,
+        ["crit"] = -0.1541,
     },
     ["PALADIN_HOLY_RAID"] = {
         ["crit"] = -0.3757,
@@ -60,7 +60,7 @@ RecommendedStatsData_StatWeights = {
         ["crit"] = -0.1768,
     },
     ["SHAMAN_RESTORATION_RAID"] = {
-        ["crit"] = -0.3607,
+        ["crit"] = -0.3719,
     },
     ["WARLOCK_DESTRUCTION_RAID"] = {
         ["hit"] = -0.1042,
@@ -71,8 +71,8 @@ RecommendedStatsData_StatWeights = {
         ["crit"] = -0.0932,
     },
     ["WARRIOR_FURY_RAID"] = {
-        ["hit"] = -0.1078,
-        ["crit"] = -0.0964,
+        ["hit"] = -0.0993,
+        ["crit"] = -0.0935,
     },
     ["WARRIOR_PROTECTION_RAID"] = {
         ["hit"] = -0.193,
