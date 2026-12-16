@@ -1,4 +1,4 @@
--- GENERATED 2026-12-15 - do not hand-edit
+-- GENERATED 2026-12-16 - do not hand-edit
 RecommendedStatsData_Caps = {
     ["DEATHKNIGHT_BLOOD_RAID"] = {
         ["hit"] = 2550,
