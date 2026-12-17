@@ -1,4 +1,4 @@
--- GENERATED 2026-12-16 - do not hand-edit
+-- GENERATED 2026-12-17 - do not hand-edit
 RecommendedStatsData_SampleSize = {
     ["SHAMAN_ENHANCEMENT_MYTHICPLUS"] = 20,
     ["SHAMAN_ENHANCEMENT_RAID"] = 20,
@@ -9,7 +9,7 @@ RecommendedStatsData_SampleSize = {
     ["HUNTER_SURVIVAL_MYTHICPLUS"] = 20,
     ["HUNTER_SURVIVAL_RAID"] = 20,
     ["PRIEST_DISCIPLINE_MYTHICPLUS"] = 19,
-    ["PRIEST_DISCIPLINE_RAID"] = 18,
+    ["PRIEST_DISCIPLINE_RAID"] = 16,
     ["MONK_BREWMASTER_MYTHICPLUS"] = 20,
     ["MONK_BREWMASTER_RAID"] = 20,
     ["WARRIOR_FURY_MYTHICPLUS"] = 20,

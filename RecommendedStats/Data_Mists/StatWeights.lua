@@ -1,4 +1,4 @@
--- GENERATED 2026-12-16 - do not hand-edit
+-- GENERATED 2026-12-17 - do not hand-edit
 RecommendedStatsData_StatWeights = {
     ["DEATHKNIGHT_BLOOD_RAID"] = {
         ["haste"] = -0.4429,
@@ -63,7 +63,7 @@ RecommendedStatsData_StatWeights = {
     ["MAGE_FROST_RAID"] = {
         ["haste"] = -0.066,
         ["crit"] = -0.1092,
-        ["mastery"] = -0.1075,
+        ["mastery"] = -0.1245,
     },
     ["MONK_BREWMASTER_RAID"] = {
         ["haste"] = -0.3469,
@@ -131,9 +131,9 @@ RecommendedStatsData_StatWeights = {
         ["mastery"] = -0.1393,
     },
     ["SHAMAN_ENHANCEMENT_RAID"] = {
-        ["haste"] = -0.179,
-        ["crit"] = -0.2456,
-        ["mastery"] = -0.1092,
+        ["haste"] = -0.1767,
+        ["crit"] = -0.2445,
+        ["mastery"] = -0.1079,
     },
     ["SHAMAN_RESTORATION_RAID"] = {
         ["haste"] = -0.208,
@@ -153,7 +153,7 @@ RecommendedStatsData_StatWeights = {
     ["WARLOCK_DESTRUCTION_RAID"] = {
         ["haste"] = -0.2891,
         ["crit"] = -0.2725,
-        ["mastery"] = -0.1423,
+        ["mastery"] = -0.1531,
     },
     ["WARRIOR_ARMS_RAID"] = {
         ["haste"] = -0.5082,

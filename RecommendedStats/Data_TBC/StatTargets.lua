@@ -1,7 +1,7 @@
--- GENERATED 2026-12-16 - do not hand-edit
+-- GENERATED 2026-12-17 - do not hand-edit
 RecommendedStatsData_Targets = {
     ["DRUID_BALANCE_RAID"] = {
-        ["crit"] = 324,
+        ["crit"] = 325,
         ["critHigh"] = 353,
         ["hit"] = 127,
         ["hitHigh"] = 139,
@@ -32,7 +32,7 @@ RecommendedStatsData_Targets = {
     },
     ["HUNTER_MARKSMANSHIP_RAID"] = {
         ["crit"] = 259,
-        ["critHigh"] = 283,
+        ["critHigh"] = 289,
         ["hit"] = 119,
         ["hitHigh"] = 142,
     },
@@ -119,17 +119,17 @@ RecommendedStatsData_Targets = {
         ["hitHigh"] = 315,
     },
     ["SHAMAN_ELEMENTAL_RAID"] = {
-        ["crit"] = 385,
+        ["crit"] = 400,
         ["critHigh"] = 458,
-        ["hit"] = 102,
+        ["hit"] = 104,
         ["hitHigh"] = 131,
-        ["haste"] = 151,
+        ["haste"] = 145,
         ["hasteHigh"] = 194,
     },
     ["SHAMAN_ENHANCEMENT_RAID"] = {
-        ["crit"] = 275,
-        ["critHigh"] = 305,
-        ["hit"] = 171,
+        ["crit"] = 287,
+        ["critHigh"] = 316,
+        ["hit"] = 167,
         ["hitHigh"] = 194,
         ["haste"] = 65,
         ["hasteHigh"] = 102,
@@ -161,7 +161,7 @@ RecommendedStatsData_Targets = {
         ["critHigh"] = 389,
         ["hit"] = 181,
         ["hitHigh"] = 220,
-        ["haste"] = 124,
+        ["haste"] = 120,
         ["hasteHigh"] = 194,
     },
     ["WARRIOR_ARMS_RAID"] = {
