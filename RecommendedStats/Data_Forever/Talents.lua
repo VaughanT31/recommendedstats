@@ -1,4 +1,4 @@
--- GENERATED 2026-12-17 - do not hand-edit
+-- GENERATED 2026-12-18 - do not hand-edit
 RecommendedStatsData_Talents = {
     ["DRUID_BALANCE_RAID"] = {
         ["n"] = 20,
@@ -9,7 +9,7 @@ RecommendedStatsData_Talents = {
                     15,
                     0,
                 },
-                ["pct"] = 65,
+                ["pct"] = 80,
             },
             {
                 ["split"] = {
@@ -21,11 +21,11 @@ RecommendedStatsData_Talents = {
             },
             {
                 ["split"] = {
-                    38,
-                    13,
+                    31,
+                    20,
                     0,
                 },
-                ["pct"] = 10,
+                ["pct"] = 5,
             },
         },
         ["median"] = {
@@ -69,7 +69,7 @@ RecommendedStatsData_Talents = {
                     10,
                     32,
                 },
-                ["pct"] = 70,
+                ["pct"] = 80,
             },
             {
                 ["split"] = {
@@ -78,14 +78,6 @@ RecommendedStatsData_Talents = {
                     41,
                 },
                 ["pct"] = 20,
-            },
-            {
-                ["split"] = {
-                    8,
-                    10,
-                    33,
-                },
-                ["pct"] = 10,
             },
         },
         ["median"] = {
@@ -137,15 +129,7 @@ RecommendedStatsData_Talents = {
                     20,
                     31,
                 },
-                ["pct"] = 95,
-            },
-            {
-                ["split"] = {
-                    4,
-                    16,
-                    31,
-                },
-                ["pct"] = 5,
+                ["pct"] = 100,
             },
         },
         ["median"] = {
@@ -163,7 +147,7 @@ RecommendedStatsData_Talents = {
                     41,
                     5,
                 },
-                ["pct"] = 70,
+                ["pct"] = 75,
             },
             {
                 ["split"] = {
@@ -172,14 +156,6 @@ RecommendedStatsData_Talents = {
                     7,
                 },
                 ["pct"] = 25,
-            },
-            {
-                ["split"] = {
-                    5,
-                    31,
-                    15,
-                },
-                ["pct"] = 5,
             },
         },
         ["median"] = {
@@ -197,15 +173,7 @@ RecommendedStatsData_Talents = {
                     20,
                     0,
                 },
-                ["pct"] = 40,
-            },
-            {
-                ["split"] = {
-                    27,
-                    8,
-                    16,
-                },
-                ["pct"] = 25,
+                ["pct"] = 50,
             },
             {
                 ["split"] = {
@@ -213,12 +181,20 @@ RecommendedStatsData_Talents = {
                     10,
                     16,
                 },
+                ["pct"] = 20,
+            },
+            {
+                ["split"] = {
+                    26,
+                    9,
+                    16,
+                },
                 ["pct"] = 15,
             },
         },
         ["median"] = {
             31,
-            11,
+            20,
             7,
         },
     },
@@ -231,7 +207,15 @@ RecommendedStatsData_Talents = {
                     16,
                     3,
                 },
-                ["pct"] = 100,
+                ["pct"] = 95,
+            },
+            {
+                ["split"] = {
+                    31,
+                    17,
+                    3,
+                },
+                ["pct"] = 5,
             },
         },
         ["median"] = {
@@ -249,7 +233,15 @@ RecommendedStatsData_Talents = {
                     31,
                     3,
                 },
-                ["pct"] = 95,
+                ["pct"] = 85,
+            },
+            {
+                ["split"] = {
+                    18,
+                    30,
+                    3,
+                },
+                ["pct"] = 10,
             },
             {
                 ["split"] = {
@@ -317,7 +309,7 @@ RecommendedStatsData_Talents = {
                     11,
                     8,
                 },
-                ["pct"] = 20,
+                ["pct"] = 15,
             },
             {
                 ["split"] = {
@@ -343,7 +335,7 @@ RecommendedStatsData_Talents = {
                     35,
                     16,
                 },
-                ["pct"] = 80,
+                ["pct"] = 90,
             },
             {
                 ["split"] = {
@@ -355,9 +347,9 @@ RecommendedStatsData_Talents = {
             },
             {
                 ["split"] = {
-                    4,
+                    10,
                     31,
-                    16,
+                    10,
                 },
                 ["pct"] = 5,
             },
@@ -381,17 +373,17 @@ RecommendedStatsData_Talents = {
             },
             {
                 ["split"] = {
-                    23,
-                    0,
-                    28,
+                    14,
+                    6,
+                    31,
                 },
                 ["pct"] = 10,
             },
             {
                 ["split"] = {
-                    14,
-                    6,
-                    31,
+                    23,
+                    0,
+                    28,
                 },
                 ["pct"] = 5,
             },
@@ -415,8 +407,8 @@ RecommendedStatsData_Talents = {
             },
             {
                 ["split"] = {
-                    27,
-                    24,
+                    32,
+                    19,
                     0,
                 },
                 ["pct"] = 5,
@@ -437,7 +429,7 @@ RecommendedStatsData_Talents = {
                     34,
                     0,
                 },
-                ["pct"] = 70,
+                ["pct"] = 75,
             },
             {
                 ["split"] = {
@@ -453,7 +445,7 @@ RecommendedStatsData_Talents = {
                     33,
                     0,
                 },
-                ["pct"] = 10,
+                ["pct"] = 5,
             },
         },
         ["median"] = {
@@ -471,23 +463,23 @@ RecommendedStatsData_Talents = {
                     3,
                     34,
                 },
-                ["pct"] = 55,
+                ["pct"] = 65,
             },
             {
                 ["split"] = {
-                    15,
+                    14,
+                    2,
+                    35,
+                },
+                ["pct"] = 15,
+            },
+            {
+                ["split"] = {
+                    13,
                     3,
-                    33,
+                    35,
                 },
-                ["pct"] = 20,
-            },
-            {
-                ["split"] = {
-                    17,
-                    0,
-                    34,
-                },
-                ["pct"] = 10,
+                ["pct"] = 5,
             },
         },
         ["median"] = {
@@ -539,7 +531,7 @@ RecommendedStatsData_Talents = {
                     30,
                     21,
                 },
-                ["pct"] = 65,
+                ["pct"] = 60,
             },
             {
                 ["split"] = {
@@ -547,7 +539,7 @@ RecommendedStatsData_Talents = {
                     35,
                     16,
                 },
-                ["pct"] = 35,
+                ["pct"] = 40,
             },
         },
         ["median"] = {
@@ -565,7 +557,7 @@ RecommendedStatsData_Talents = {
                     8,
                     12,
                 },
-                ["pct"] = 90,
+                ["pct"] = 75,
             },
             {
                 ["split"] = {
@@ -573,7 +565,7 @@ RecommendedStatsData_Talents = {
                     7,
                     13,
                 },
-                ["pct"] = 10,
+                ["pct"] = 25,
             },
         },
         ["median"] = {
@@ -595,17 +587,17 @@ RecommendedStatsData_Talents = {
             },
             {
                 ["split"] = {
-                    32,
+                    35,
                     11,
-                    8,
+                    5,
                 },
                 ["pct"] = 10,
             },
             {
                 ["split"] = {
-                    35,
-                    11,
-                    5,
+                    31,
+                    16,
+                    4,
                 },
                 ["pct"] = 5,
             },
@@ -622,18 +614,18 @@ RecommendedStatsData_Talents = {
             {
                 ["split"] = {
                     17,
-                    1,
-                    33,
+                    2,
+                    32,
                 },
-                ["pct"] = 50,
+                ["pct"] = 40,
             },
             {
                 ["split"] = {
                     17,
-                    2,
-                    32,
+                    1,
+                    33,
                 },
-                ["pct"] = 25,
+                ["pct"] = 35,
             },
             {
                 ["split"] = {
@@ -641,7 +633,7 @@ RecommendedStatsData_Talents = {
                     0,
                     34,
                 },
-                ["pct"] = 25,
+                ["pct"] = 20,
             },
         },
         ["median"] = {
@@ -693,7 +685,7 @@ RecommendedStatsData_Talents = {
                     11,
                     5,
                 },
-                ["pct"] = 85,
+                ["pct"] = 95,
             },
             {
                 ["split"] = {
@@ -701,7 +693,7 @@ RecommendedStatsData_Talents = {
                     11,
                     0,
                 },
-                ["pct"] = 15,
+                ["pct"] = 5,
             },
         },
         ["median"] = {
@@ -741,19 +733,19 @@ RecommendedStatsData_Talents = {
             },
             {
                 ["split"] = {
-                    8,
-                    11,
-                    32,
-                },
-                ["pct"] = 20,
-            },
-            {
-                ["split"] = {
                     9,
                     11,
                     31,
                 },
                 ["pct"] = 15,
+            },
+            {
+                ["split"] = {
+                    8,
+                    11,
+                    32,
+                },
+                ["pct"] = 10,
             },
         },
         ["median"] = {
@@ -771,7 +763,7 @@ RecommendedStatsData_Talents = {
                     18,
                     1,
                 },
-                ["pct"] = 85,
+                ["pct"] = 80,
             },
             {
                 ["split"] = {
@@ -779,7 +771,15 @@ RecommendedStatsData_Talents = {
                     17,
                     2,
                 },
-                ["pct"] = 15,
+                ["pct"] = 10,
+            },
+            {
+                ["split"] = {
+                    32,
+                    19,
+                    0,
+                },
+                ["pct"] = 5,
             },
         },
         ["median"] = {
@@ -797,7 +797,7 @@ RecommendedStatsData_Talents = {
                     33,
                     0,
                 },
-                ["pct"] = 55,
+                ["pct"] = 70,
             },
             {
                 ["split"] = {
@@ -805,7 +805,7 @@ RecommendedStatsData_Talents = {
                     34,
                     0,
                 },
-                ["pct"] = 45,
+                ["pct"] = 30,
             },
         },
         ["median"] = {
@@ -831,15 +831,15 @@ RecommendedStatsData_Talents = {
                     15,
                     32,
                 },
-                ["pct"] = 35,
+                ["pct"] = 25,
             },
             {
                 ["split"] = {
-                    0,
-                    15,
-                    36,
+                    2,
+                    17,
+                    32,
                 },
-                ["pct"] = 5,
+                ["pct"] = 20,
             },
         },
         ["median"] = {

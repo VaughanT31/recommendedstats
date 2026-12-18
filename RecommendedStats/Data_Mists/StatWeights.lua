@@ -1,4 +1,4 @@
--- GENERATED 2026-12-17 - do not hand-edit
+-- GENERATED 2026-12-18 - do not hand-edit
 RecommendedStatsData_StatWeights = {
     ["DEATHKNIGHT_BLOOD_RAID"] = {
         ["haste"] = -0.4429,
@@ -71,9 +71,9 @@ RecommendedStatsData_StatWeights = {
         ["mastery"] = -1.3011,
     },
     ["MONK_MISTWEAVER_RAID"] = {
-        ["haste"] = -0.5093,
+        ["haste"] = -0.5111,
         ["crit"] = -0.1354,
-        ["mastery"] = -0.4166,
+        ["mastery"] = -0.4136,
     },
     ["MONK_WINDWALKER_RAID"] = {
         ["haste"] = -0.0836,
@@ -131,9 +131,9 @@ RecommendedStatsData_StatWeights = {
         ["mastery"] = -0.1393,
     },
     ["SHAMAN_ENHANCEMENT_RAID"] = {
-        ["haste"] = -0.1767,
-        ["crit"] = -0.2445,
-        ["mastery"] = -0.1079,
+        ["haste"] = -0.179,
+        ["crit"] = -0.2456,
+        ["mastery"] = -0.1092,
     },
     ["SHAMAN_RESTORATION_RAID"] = {
         ["haste"] = -0.208,

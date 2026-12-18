@@ -1,4 +1,4 @@
--- GENERATED 2026-12-17 - do not hand-edit
+-- GENERATED 2026-12-18 - do not hand-edit
 RecommendedStatsData_StatWeights = {
     ["DRUID_BALANCE_RAID"] = {
         ["crit"] = -0.0857,
@@ -21,12 +21,12 @@ RecommendedStatsData_StatWeights = {
         ["hit"] = -0.085,
     },
     ["HUNTER_MARKSMANSHIP_RAID"] = {
-        ["crit"] = -0.2238,
-        ["hit"] = -0.2024,
+        ["crit"] = -0.2211,
+        ["hit"] = -0.1977,
     },
     ["HUNTER_SURVIVAL_RAID"] = {
-        ["crit"] = -0.1796,
-        ["hit"] = -0.2332,
+        ["crit"] = -0.1818,
+        ["hit"] = -0.2664,
     },
     ["MAGE_ARCANE_RAID"] = {
         ["crit"] = -0.1157,
@@ -39,16 +39,17 @@ RecommendedStatsData_StatWeights = {
         ["haste"] = -0.405,
     },
     ["MAGE_FROST_RAID"] = {
-        ["crit"] = -0.1392,
-        ["hit"] = -0.1602,
-        ["haste"] = -0.6642,
+        ["crit"] = -0.1391,
+        ["hit"] = -0.1582,
+        ["haste"] = -0.6692,
     },
     ["PALADIN_HOLY_RAID"] = {
-        ["crit"] = -0.2552,
-        ["haste"] = -0.959,
+        ["crit"] = -0.2359,
+        ["haste"] = -0.9057,
     },
     ["PALADIN_PROTECTION_RAID"] = {
-        ["crit"] = -1.8224,
+        ["crit"] = -1.7382,
+        ["hit"] = -1.3207,
     },
     ["PALADIN_RETRIBUTION_RAID"] = {
         ["crit"] = -0.1384,
@@ -59,7 +60,7 @@ RecommendedStatsData_StatWeights = {
         ["haste"] = -0.8691,
     },
     ["PRIEST_HOLY_RAID"] = {
-        ["haste"] = -0.5998,
+        ["haste"] = -0.6075,
     },
     ["PRIEST_SHADOW_RAID"] = {
         ["crit"] = -0.2057,
@@ -67,16 +68,16 @@ RecommendedStatsData_StatWeights = {
         ["haste"] = -0.6226,
     },
     ["ROGUE_ASSASSINATION_RAID"] = {
-        ["crit"] = -0.1505,
-        ["hit"] = -0.1561,
+        ["crit"] = -0.1465,
+        ["hit"] = -0.1515,
     },
     ["ROGUE_COMBAT_RAID"] = {
         ["crit"] = -0.1664,
         ["hit"] = -0.086,
     },
     ["ROGUE_SUBTLETY_RAID"] = {
-        ["crit"] = -0.2044,
-        ["hit"] = -0.1972,
+        ["crit"] = -0.1838,
+        ["hit"] = -0.1986,
     },
     ["SHAMAN_ELEMENTAL_RAID"] = {
         ["crit"] = -0.112,

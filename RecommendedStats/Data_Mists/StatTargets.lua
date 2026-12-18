@@ -1,4 +1,4 @@
--- GENERATED 2026-12-17 - do not hand-edit
+-- GENERATED 2026-12-18 - do not hand-edit
 RecommendedStatsData_Targets = {
     ["DEATHKNIGHT_BLOOD_RAID"] = {
         ["haste"] = 4642,
@@ -209,12 +209,12 @@ RecommendedStatsData_Targets = {
         ["masteryHigh"] = 23576,
     },
     ["SHAMAN_ENHANCEMENT_RAID"] = {
-        ["haste"] = 12633,
+        ["haste"] = 12295,
         ["hasteHigh"] = 13416,
-        ["crit"] = 4609,
+        ["crit"] = 4529,
         ["critHigh"] = 5699,
-        ["mastery"] = 20383,
-        ["masteryHigh"] = 20981,
+        ["mastery"] = 20418,
+        ["masteryHigh"] = 21234,
     },
     ["SHAMAN_RESTORATION_RAID"] = {
         ["haste"] = 14631,

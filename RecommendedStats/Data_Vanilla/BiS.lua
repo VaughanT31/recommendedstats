@@ -1,4 +1,4 @@
--- GENERATED 2026-12-17 - do not hand-edit
+-- GENERATED 2026-12-18 - do not hand-edit
 if (C_Seasons and C_Seasons.GetActiveSeason and C_Seasons.GetActiveSeason() == ((Enum and Enum.SeasonID and Enum.SeasonID.SeasonOfDiscovery) or 2)) then return end
 RecommendedStatsData_BiS = {
     ["DRUID_BALANCE_RAID"] = {
@@ -351,7 +351,7 @@ RecommendedStatsData_BiS = {
             ["altItemID"] = 16449,
             ["altPct"] = 10,
             ["altIlvl"] = 74,
-            ["enchantID"] = 2716,
+            ["enchantID"] = 2717,
             ["enchantPct"] = 40,
             ["changedAt"] = "2000-01-01",
         },
@@ -368,16 +368,16 @@ RecommendedStatsData_BiS = {
         },
         ["WAIST"] = {
             ["itemID"] = 21586,
-            ["pct"] = 90,
+            ["pct"] = 85,
             ["ilvl"] = 88,
-            ["altItemID"] = 19396,
-            ["altPct"] = 5,
-            ["altIlvl"] = 75,
+            ["altItemID"] = 21675,
+            ["altPct"] = 10,
+            ["altIlvl"] = 76,
             ["changedAt"] = "2000-01-01",
         },
         ["LEGS"] = {
             ["itemID"] = 23071,
-            ["pct"] = 85,
+            ["pct"] = 80,
             ["ilvl"] = 83,
             ["altItemID"] = 16450,
             ["altPct"] = 5,
@@ -442,7 +442,7 @@ RecommendedStatsData_BiS = {
             ["pct"] = 65,
             ["ilvl"] = 90,
             ["altItemID"] = 22954,
-            ["altPct"] = 50,
+            ["altPct"] = 45,
             ["altIlvl"] = 85,
             ["changedAt"] = "2000-01-01",
         },
@@ -450,9 +450,9 @@ RecommendedStatsData_BiS = {
             ["itemID"] = 19406,
             ["pct"] = 55,
             ["ilvl"] = 75,
-            ["altItemID"] = 23041,
+            ["altItemID"] = 11811,
             ["altPct"] = 10,
-            ["altIlvl"] = 90,
+            ["altIlvl"] = 55,
             ["changedAt"] = "2000-01-01",
         },
         ["BACK"] = {
