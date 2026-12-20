@@ -1,4 +1,4 @@
--- GENERATED 2026-12-18 - do not hand-edit
+-- GENERATED 2026-12-20 - do not hand-edit
 RecommendedStatsData_Targets = {
     ["DRUID_BALANCE_RAID"] = {
         ["crit"] = 325,
@@ -59,12 +59,12 @@ RecommendedStatsData_Targets = {
         ["hasteHigh"] = 114,
     },
     ["MAGE_FROST_RAID"] = {
-        ["crit"] = 356,
-        ["critHigh"] = 407,
+        ["crit"] = 342,
+        ["critHigh"] = 394,
         ["hit"] = 152,
         ["hitHigh"] = 166,
         ["haste"] = 83,
-        ["hasteHigh"] = 136,
+        ["hasteHigh"] = 145,
     },
     ["PALADIN_HOLY_RAID"] = {
         ["crit"] = 218,

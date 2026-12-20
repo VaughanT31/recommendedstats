@@ -1,4 +1,4 @@
--- GENERATED 2026-12-18 - do not hand-edit
+-- GENERATED 2026-12-20 - do not hand-edit
 RecommendedStatsData_StatWeights = {
     ["DEATHKNIGHT_BLOOD_RAID"] = {
         ["haste"] = -0.4429,
@@ -156,9 +156,9 @@ RecommendedStatsData_StatWeights = {
         ["mastery"] = -0.1531,
     },
     ["WARRIOR_ARMS_RAID"] = {
-        ["haste"] = -0.5082,
-        ["crit"] = -0.1304,
-        ["mastery"] = -0.243,
+        ["haste"] = -0.5155,
+        ["crit"] = -0.1314,
+        ["mastery"] = -0.2564,
     },
     ["WARRIOR_FURY_RAID"] = {
         ["haste"] = -0.4846,
@@ -168,6 +168,6 @@ RecommendedStatsData_StatWeights = {
     ["WARRIOR_PROTECTION_RAID"] = {
         ["haste"] = -1.0833,
         ["crit"] = -0.8836,
-        ["mastery"] = -0.4457,
+        ["mastery"] = -0.4366,
     },
 }

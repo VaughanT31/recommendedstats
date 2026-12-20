@@ -1,4 +1,4 @@
--- GENERATED 2026-12-18 - do not hand-edit
+-- GENERATED 2026-12-20 - do not hand-edit
 RecommendedStatsData_Targets = {
     ["DEATHKNIGHT_BLOOD_RAID"] = {
         ["haste"] = 4642,
@@ -115,7 +115,7 @@ RecommendedStatsData_Targets = {
     ["MONK_MISTWEAVER_RAID"] = {
         ["haste"] = 6694,
         ["hasteHigh"] = 12132,
-        ["crit"] = 16320,
+        ["crit"] = 16340,
         ["critHigh"] = 18231,
         ["mastery"] = 8433,
         ["masteryHigh"] = 11281,
@@ -250,10 +250,10 @@ RecommendedStatsData_Targets = {
     },
     ["WARRIOR_ARMS_RAID"] = {
         ["haste"] = 3029,
-        ["hasteHigh"] = 4903,
+        ["hasteHigh"] = 6029,
         ["crit"] = 19611,
         ["critHigh"] = 20238,
-        ["mastery"] = 13161,
+        ["mastery"] = 13144,
         ["masteryHigh"] = 16069,
     },
     ["WARRIOR_FURY_RAID"] = {
@@ -269,7 +269,7 @@ RecommendedStatsData_Targets = {
         ["hasteHigh"] = 1912,
         ["crit"] = 7370,
         ["critHigh"] = 17408,
-        ["mastery"] = 2919,
+        ["mastery"] = 2930,
         ["masteryHigh"] = 5965,
     },
 }
