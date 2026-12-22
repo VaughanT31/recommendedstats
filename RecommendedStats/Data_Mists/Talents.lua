@@ -1,4 +1,4 @@
--- GENERATED 2026-12-20 - do not hand-edit
+-- GENERATED 2026-12-22 - do not hand-edit
 RecommendedStatsData_Talents = {
     ["DEATHKNIGHT_BLOOD_RAID"] = {
         ["n"] = 20,
@@ -39,11 +39,11 @@ RecommendedStatsData_Talents = {
             },
             {
                 ["spellID"] = 146650,
-                ["pct"] = 80,
+                ["pct"] = 75,
             },
             {
                 ["spellID"] = 58623,
-                ["pct"] = 65,
+                ["pct"] = 70,
             },
             {
                 ["spellID"] = 59309,
@@ -51,7 +51,7 @@ RecommendedStatsData_Talents = {
             },
             {
                 ["spellID"] = 146653,
-                ["pct"] = 65,
+                ["pct"] = 60,
             },
             {
                 ["spellID"] = 58657,
@@ -59,11 +59,11 @@ RecommendedStatsData_Talents = {
             },
             {
                 ["spellID"] = 59332,
-                ["pct"] = 45,
+                ["pct"] = 50,
             },
             {
                 ["spellID"] = 146648,
-                ["pct"] = 30,
+                ["pct"] = 25,
             },
         },
     },
@@ -412,7 +412,7 @@ RecommendedStatsData_Talents = {
             },
             {
                 ["spellID"] = 54733,
-                ["pct"] = 30,
+                ["pct"] = 25,
             },
         },
     },
@@ -987,9 +987,9 @@ RecommendedStatsData_Talents = {
         ["tiers"] = {
             {
                 ["spellID"] = 116841,
-                ["pct"] = 80,
+                ["pct"] = 85,
                 ["altSpellID"] = 115174,
-                ["altPct"] = 20,
+                ["altPct"] = 15,
             },
             {
                 ["spellID"] = 123986,
@@ -1007,9 +1007,9 @@ RecommendedStatsData_Talents = {
             },
             {
                 ["spellID"] = 122783,
-                ["pct"] = 85,
+                ["pct"] = 90,
                 ["altSpellID"] = 122278,
-                ["altPct"] = 10,
+                ["altPct"] = 5,
             },
             {
                 ["spellID"] = 116847,
@@ -1023,22 +1023,22 @@ RecommendedStatsData_Talents = {
             },
             {
                 ["spellID"] = 120482,
-                ["pct"] = 80,
+                ["pct"] = 75,
             },
             {
                 ["spellID"] = 125901,
-                ["pct"] = 60,
-            },
-            {
-                ["spellID"] = 120477,
-                ["pct"] = 55,
+                ["pct"] = 65,
             },
             {
                 ["spellID"] = 125154,
-                ["pct"] = 55,
+                ["pct"] = 60,
             },
             {
                 ["spellID"] = 120483,
+                ["pct"] = 55,
+            },
+            {
+                ["spellID"] = 120477,
                 ["pct"] = 50,
             },
             {
@@ -1616,9 +1616,9 @@ RecommendedStatsData_Talents = {
             },
             {
                 ["spellID"] = 108210,
-                ["pct"] = 75,
+                ["pct"] = 70,
                 ["altSpellID"] = 74001,
-                ["altPct"] = 25,
+                ["altPct"] = 30,
             },
             {
                 ["spellID"] = 31230,
@@ -1662,11 +1662,11 @@ RecommendedStatsData_Talents = {
             },
             {
                 ["spellID"] = 58033,
-                ["pct"] = 65,
+                ["pct"] = 60,
             },
             {
                 ["spellID"] = 63252,
-                ["pct"] = 55,
+                ["pct"] = 60,
             },
             {
                 ["spellID"] = 58039,

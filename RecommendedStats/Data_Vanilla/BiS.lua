@@ -1,4 +1,4 @@
--- GENERATED 2026-12-20 - do not hand-edit
+-- GENERATED 2026-12-22 - do not hand-edit
 if (C_Seasons and C_Seasons.GetActiveSeason and C_Seasons.GetActiveSeason() == ((Enum and Enum.SeasonID and Enum.SeasonID.SeasonOfDiscovery) or 2)) then return end
 RecommendedStatsData_BiS = {
     ["DRUID_BALANCE_RAID"] = {
@@ -2228,10 +2228,10 @@ RecommendedStatsData_BiS = {
         },
         ["HANDS"] = {
             ["itemID"] = 19407,
-            ["pct"] = 50,
+            ["pct"] = 56,
             ["ilvl"] = 75,
             ["altItemID"] = 21585,
-            ["altPct"] = 39,
+            ["altPct"] = 33,
             ["altIlvl"] = 88,
             ["enchantID"] = 2614,
             ["enchantPct"] = 94,
