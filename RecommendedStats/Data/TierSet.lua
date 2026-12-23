@@ -1,2 +1,2 @@
--- GENERATED 2026-12-22 - do not hand-edit
+-- GENERATED 2026-12-23 - do not hand-edit
 RecommendedStatsData_TierSet = {}

@@ -1,4 +1,4 @@
--- GENERATED 2026-12-22 - do not hand-edit
+-- GENERATED 2026-12-23 - do not hand-edit
 RecommendedStatsData_Targets = {
     ["DRUID_BALANCE_RAID"] = {
         ["crit"] = 325,
@@ -51,7 +51,7 @@ RecommendedStatsData_Targets = {
         ["hasteHigh"] = 166,
     },
     ["MAGE_FIRE_RAID"] = {
-        ["crit"] = 354,
+        ["crit"] = 355,
         ["critHigh"] = 431,
         ["hit"] = 155,
         ["hitHigh"] = 170,
@@ -179,9 +179,9 @@ RecommendedStatsData_Targets = {
         ["hitHigh"] = 164,
     },
     ["WARRIOR_PROTECTION_RAID"] = {
-        ["crit"] = 281,
+        ["crit"] = 279,
         ["critHigh"] = 335,
-        ["hit"] = 98,
-        ["hitHigh"] = 108,
+        ["hit"] = 97,
+        ["hitHigh"] = 106,
     },
 }
