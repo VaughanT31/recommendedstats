@@ -73,6 +73,14 @@ local ANNOUNCEMENTS = {
             "After those come spenders and the rest, by what one press of each is worth. Filler stays last.",
         },
     },
+    {
+        id = "2026-12-24-drag",
+        title = "What's New in RecommendedStats",
+        lines = {
+            "Priorities: drag any spell icon straight onto your action bars while you read the guide.",
+            "It works out of combat, for spells your character knows. Hover an icon and the tooltip tells you if it can be dragged.",
+        },
+    },
 }
 
 local function LatestAnnouncement()

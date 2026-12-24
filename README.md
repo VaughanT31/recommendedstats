@@ -47,7 +47,7 @@ The Classic versions are raid only and have no Priorities window yet.
 
 ![Row size dropdown open](docs/druid_menu_skin_dropdown.png)
 
-**Priorities**: the Priorities tab opens the priorities window. Hover any icon for the spell's own tooltip and how top players use it.
+**Priorities**: the Priorities tab opens the priorities window. Hover any icon for the spell's own tooltip and how top players use it, and drag a spell straight onto your action bars.
 
 ![Rotation window, Arcane Mage on one raid boss](docs/screenshot_mage_rotation.png)
 
@@ -116,6 +116,7 @@ Click the **Priorities** tab (or type `/rs priorities`, `/rs rotation` still wor
    - **Priority**: one numbered list, ordered by how quickly top players press each spell once it's ready (its cooldown back, or its proc up), quickest first. Then spenders and the other core presses, by what one press of each is worth, and filler last. A spell that spends a proc says so on its row ("When Hot Streak! is up"), with the press that gives it.
    - **When to use CDs**: when each long cooldown is first used, how often, and what it is pressed together with.
 3. Hover any icon for the spell's tooltip and a line on how top players use it.
+4. Drag a spell icon onto your action bars to set them up while you read. It works out of combat, for spells your character knows; the tooltip says when a spell can't be dragged.
 
 If too few top players run your hero talents to read from, the window shows the tree they do run and says so. Healers get the Priority column only, since healing cooldowns follow the boss's damage rather than a fixed timing.
 

@@ -7,6 +7,7 @@ Click the **Priorities** tab, or type `/rs priorities`. It follows your current 
 1. Leave the dropdown on **Overall** for all bosses together, pick one raid boss, or pick **Mythic+: bosses** or **Mythic+: trash pulls (AoE)**.
 2. Read the three columns left to right.
 3. Hover any icon for the spell's tooltip and a line on how top players use it.
+4. Drag a spell icon onto your action bars to set them up while you read. It works out of combat, for spells your character knows. The tooltip says when a spell can't be dragged (another talent build, or an item).
 
 ### The three columns
 

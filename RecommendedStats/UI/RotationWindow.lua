@@ -158,6 +158,36 @@ local function SpellName(id, tree)
     return (tree.names and tree.names[tostring(id)]) or "?"
 end
 
+-- The id to put on the cursor for a spell shown in the guide: the spell itself when this character
+-- knows it, else its base spell (the logs can carry a talent's override id, which the spellbook
+-- files under the spell it replaces). nil when neither is known (another talent build, an item).
+local function IsKnown(id)
+    if IsPlayerSpell and IsPlayerSpell(id) then return true end
+    if IsSpellKnownOrOverridesKnown and IsSpellKnownOrOverridesKnown(id) then return true end
+    return IsSpellKnown and IsSpellKnown(id) or false
+end
+
+local function KnownSpellID(id)
+    if not id then return nil end
+    if IsKnown(id) then return id end
+    local base = FindBaseSpellByID and FindBaseSpellByID(id)
+    if base and base ~= id and IsKnown(base) then return base end
+    return nil
+end
+
+-- Drag a spell icon onto the action bars, out of combat (placing an action is blocked in combat).
+local function IconOnDragStart(self)
+    if self.isBuff or InCombatLockdown() then return end
+    local id = KnownSpellID(self.spellID)
+    if not id then return end
+    GameTooltip:Hide()
+    if C_Spell and C_Spell.PickupSpell then
+        C_Spell.PickupSpell(id)
+    elseif PickupSpell then
+        PickupSpell(id)
+    end
+end
+
 local function IconOnEnter(self)
     GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
     if self.spellID then GameTooltip:SetSpellByID(self.spellID) end
@@ -165,6 +195,16 @@ local function IconOnEnter(self)
     if self.tips and #self.tips > 0 then
         GameTooltip:AddLine(" ")
         for _, line in ipairs(self.tips) do GameTooltip:AddLine(line, GOLD[1], GOLD[2], GOLD[3], true) end
+    end
+    if not self.isBuff and self.spellID then
+        GameTooltip:AddLine(" ")
+        if not KnownSpellID(self.spellID) then
+            GameTooltip:AddLine(L.ROTATION_DRAG_UNKNOWN, DIM[1], DIM[2], DIM[3], true)
+        elseif InCombatLockdown() then
+            GameTooltip:AddLine(L.ROTATION_DRAG_COMBAT, DIM[1], DIM[2], DIM[3], true)
+        else
+            GameTooltip:AddLine(L.ROTATION_DRAG, 0.45, 0.85, 0.5, true)
+        end
     end
     GameTooltip:Show()
 end
@@ -184,12 +224,14 @@ local function PlaceIcon(x, y, size, id, tree, tips, isBuff)
         b.icon:SetTexCoord(0.08, 0.92, 0.08, 0.92)
         b:SetScript("OnEnter", IconOnEnter)
         b:SetScript("OnLeave", function() GameTooltip:Hide() end)
+        b:RegisterForDrag("LeftButton")
+        b:SetScript("OnDragStart", IconOnDragStart)
         iconPool[usedIcons] = b
     end
     b:SetSize(size, size)
     b:ClearAllPoints()
     b:SetPoint("TOPLEFT", body, "TOPLEFT", x, -y)
-    b.spellID, b.tips, b.fallbackName = id, tips, SpellName(id, tree)
+    b.spellID, b.tips, b.fallbackName, b.isBuff = id, tips, SpellName(id, tree), isBuff
     b.icon:SetTexture((C_Spell and C_Spell.GetSpellTexture and C_Spell.GetSpellTexture(id)) or 134400)
     local c = isBuff and GOLD or ICON_BORDER
     b.border:SetColorTexture(c[1], c[2], c[3], 1)
