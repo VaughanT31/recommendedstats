@@ -1,4 +1,4 @@
--- GENERATED 2026-12-23 - do not hand-edit
+-- GENERATED 2026-12-24 - do not hand-edit
 RecommendedStatsData_Targets = {
     ["DEATHKNIGHT_BLOOD_RAID"] = {
         ["haste"] = 4642,
@@ -166,7 +166,7 @@ RecommendedStatsData_Targets = {
         ["crit"] = 11476,
         ["critHigh"] = 13847,
         ["mastery"] = 13060,
-        ["masteryHigh"] = 18258,
+        ["masteryHigh"] = 16991,
     },
     ["PRIEST_SHADOW_RAID"] = {
         ["haste"] = 17241,
@@ -237,8 +237,8 @@ RecommendedStatsData_Targets = {
         ["hasteHigh"] = 17392,
         ["crit"] = 4238,
         ["critHigh"] = 4993,
-        ["mastery"] = 17865,
-        ["masteryHigh"] = 19543,
+        ["mastery"] = 17581,
+        ["masteryHigh"] = 19360,
     },
     ["WARLOCK_DESTRUCTION_RAID"] = {
         ["haste"] = 10281,

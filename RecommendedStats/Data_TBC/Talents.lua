@@ -1,4 +1,4 @@
--- GENERATED 2026-12-23 - do not hand-edit
+-- GENERATED 2026-12-24 - do not hand-edit
 RecommendedStatsData_Talents = {
     ["DRUID_BALANCE_RAID"] = {
         ["n"] = 20,
@@ -259,7 +259,7 @@ RecommendedStatsData_Talents = {
                     0,
                     43,
                 },
-                ["pct"] = 65,
+                ["pct"] = 60,
             },
             {
                 ["split"] = {
@@ -387,7 +387,7 @@ RecommendedStatsData_Talents = {
                     30,
                     0,
                 },
-                ["pct"] = 40,
+                ["pct"] = 45,
             },
             {
                 ["split"] = {
@@ -403,7 +403,7 @@ RecommendedStatsData_Talents = {
                     19,
                     0,
                 },
-                ["pct"] = 25,
+                ["pct"] = 20,
             },
         },
         ["median"] = {
@@ -645,15 +645,7 @@ RecommendedStatsData_Talents = {
                     0,
                     21,
                 },
-                ["pct"] = 40,
-            },
-            {
-                ["split"] = {
-                    38,
-                    2,
-                    21,
-                },
-                ["pct"] = 30,
+                ["pct"] = 45,
             },
             {
                 ["split"] = {
@@ -661,7 +653,15 @@ RecommendedStatsData_Talents = {
                     0,
                     23,
                 },
-                ["pct"] = 30,
+                ["pct"] = 35,
+            },
+            {
+                ["split"] = {
+                    38,
+                    2,
+                    21,
+                },
+                ["pct"] = 20,
             },
         },
         ["median"] = {

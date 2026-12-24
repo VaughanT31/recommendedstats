@@ -1,4 +1,4 @@
--- GENERATED 2026-12-23 - do not hand-edit
+-- GENERATED 2026-12-24 - do not hand-edit
 RecommendedStatsData_StatWeights = {
     ["DEATHKNIGHT_BLOOD_RAID"] = {
         ["haste"] = -0.4307,
@@ -103,7 +103,7 @@ RecommendedStatsData_StatWeights = {
     ["PRIEST_HOLY_RAID"] = {
         ["haste"] = -1.6078,
         ["crit"] = -0.3793,
-        ["mastery"] = -0.3538,
+        ["mastery"] = -0.345,
     },
     ["PRIEST_SHADOW_RAID"] = {
         ["haste"] = -0.0483,
@@ -146,9 +146,9 @@ RecommendedStatsData_StatWeights = {
         ["mastery"] = -0.0834,
     },
     ["WARLOCK_DEMONOLOGY_RAID"] = {
-        ["haste"] = -0.1173,
-        ["crit"] = -0.232,
-        ["mastery"] = -0.1066,
+        ["haste"] = -0.117,
+        ["crit"] = -0.2215,
+        ["mastery"] = -0.0978,
     },
     ["WARLOCK_DESTRUCTION_RAID"] = {
         ["haste"] = -0.29,

@@ -1,4 +1,4 @@
--- GENERATED 2026-12-23 - do not hand-edit
+-- GENERATED 2026-12-24 - do not hand-edit
 RecommendedStatsData_Targets = {
     ["DRUID_BALANCE_RAID"] = {
         ["crit"] = 49,
@@ -10,12 +10,12 @@ RecommendedStatsData_Targets = {
     },
     ["DRUID_GUARDIAN_RAID"] = {
         ["crit"] = 28,
-        ["critHigh"] = 63,
+        ["critHigh"] = 49,
     },
     ["DRUID_RESTORATION_RAID"] = {},
     ["HUNTER_BEASTMASTERY_RAID"] = {
         ["crit"] = 98,
-        ["critHigh"] = 112,
+        ["critHigh"] = 99,
     },
     ["HUNTER_MARKSMANSHIP_RAID"] = {
         ["crit"] = 84,
@@ -30,48 +30,48 @@ RecommendedStatsData_Targets = {
         ["critHigh"] = 70,
     },
     ["MAGE_FIRE_RAID"] = {
-        ["crit"] = 56,
-        ["critHigh"] = 65,
+        ["crit"] = 49,
+        ["critHigh"] = 63,
     },
     ["MAGE_FROST_RAID"] = {
-        ["crit"] = 36,
-        ["critHigh"] = 64,
+        ["crit"] = 35,
+        ["critHigh"] = 63,
     },
     ["PALADIN_HOLY_RAID"] = {
-        ["crit"] = 28,
-        ["critHigh"] = 91,
+        ["crit"] = 42,
+        ["critHigh"] = 126,
     },
     ["PALADIN_PROTECTION_RAID"] = {
         ["crit"] = 14,
         ["critHigh"] = 42,
     },
     ["PALADIN_RETRIBUTION_RAID"] = {
-        ["crit"] = 77,
-        ["critHigh"] = 112,
+        ["crit"] = 70,
+        ["critHigh"] = 105,
     },
     ["PRIEST_DISCIPLINE_RAID"] = {
         ["crit"] = 28,
-        ["critHigh"] = 35,
+        ["critHigh"] = 28,
     },
     ["PRIEST_HOLY_RAID"] = {
-        ["crit"] = 28,
+        ["crit"] = 14,
         ["critHigh"] = 28,
     },
     ["PRIEST_SHADOW_RAID"] = {
         ["crit"] = 42,
-        ["critHigh"] = 70,
+        ["critHigh"] = 77,
     },
     ["ROGUE_ASSASSINATION_RAID"] = {
         ["crit"] = 98,
-        ["critHigh"] = 105,
+        ["critHigh"] = 112,
     },
     ["ROGUE_COMBAT_RAID"] = {
         ["crit"] = 84,
         ["critHigh"] = 98,
     },
     ["ROGUE_SUBTLETY_RAID"] = {
-        ["crit"] = 91,
-        ["critHigh"] = 98,
+        ["crit"] = 98,
+        ["critHigh"] = 105,
     },
     ["SHAMAN_ELEMENTAL_RAID"] = {
         ["crit"] = 49,
@@ -82,24 +82,24 @@ RecommendedStatsData_Targets = {
         ["critHigh"] = 98,
     },
     ["SHAMAN_RESTORATION_RAID"] = {
-        ["crit"] = 28,
+        ["crit"] = 21,
         ["critHigh"] = 35,
     },
     ["WARLOCK_AFFLICTION_RAID"] = {
         ["crit"] = 49,
-        ["critHigh"] = 63,
+        ["critHigh"] = 70,
     },
     ["WARLOCK_DEMONOLOGY_RAID"] = {
         ["crit"] = 14,
-        ["critHigh"] = 35,
+        ["critHigh"] = 42,
     },
     ["WARLOCK_DESTRUCTION_RAID"] = {
         ["crit"] = 21,
-        ["critHigh"] = 35,
+        ["critHigh"] = 42,
     },
     ["WARRIOR_ARMS_RAID"] = {
         ["crit"] = 119,
-        ["critHigh"] = 133,
+        ["critHigh"] = 126,
     },
     ["WARRIOR_FURY_RAID"] = {
         ["crit"] = 133,
@@ -107,6 +107,6 @@ RecommendedStatsData_Targets = {
     },
     ["WARRIOR_PROTECTION_RAID"] = {
         ["crit"] = 56,
-        ["critHigh"] = 91,
+        ["critHigh"] = 84,
     },
 }

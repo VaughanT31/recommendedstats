@@ -1,4 +1,4 @@
--- GENERATED 2026-12-23 - do not hand-edit
+-- GENERATED 2026-12-24 - do not hand-edit
 RecommendedStatsData_Targets = {
     ["DRUID_BALANCE_RAID"] = {
         ["crit"] = 325,
@@ -59,7 +59,7 @@ RecommendedStatsData_Targets = {
         ["hasteHigh"] = 114,
     },
     ["MAGE_FROST_RAID"] = {
-        ["crit"] = 336,
+        ["crit"] = 354,
         ["critHigh"] = 394,
         ["hit"] = 152,
         ["hitHigh"] = 166,
@@ -143,11 +143,11 @@ RecommendedStatsData_Targets = {
         ["hasteHigh"] = 267,
     },
     ["WARLOCK_AFFLICTION_RAID"] = {
-        ["crit"] = 339,
-        ["critHigh"] = 371,
+        ["crit"] = 346,
+        ["critHigh"] = 387,
         ["hit"] = 180,
         ["hitHigh"] = 202,
-        ["haste"] = 83,
+        ["haste"] = 101,
         ["hasteHigh"] = 163,
     },
     ["WARLOCK_DEMONOLOGY_RAID"] = {
@@ -173,10 +173,10 @@ RecommendedStatsData_Targets = {
         ["hitHigh"] = 155,
     },
     ["WARRIOR_FURY_RAID"] = {
-        ["crit"] = 300,
-        ["critHigh"] = 324,
+        ["crit"] = 301,
+        ["critHigh"] = 339,
         ["hit"] = 117,
-        ["hitHigh"] = 164,
+        ["hitHigh"] = 158,
     },
     ["WARRIOR_PROTECTION_RAID"] = {
         ["crit"] = 279,
