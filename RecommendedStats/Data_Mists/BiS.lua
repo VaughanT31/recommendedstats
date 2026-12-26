@@ -1,4 +1,4 @@
--- GENERATED 2026-12-24 - do not hand-edit
+-- GENERATED 2026-12-25 - do not hand-edit
 RecommendedStatsData_BiS = {
     ["DEATHKNIGHT_BLOOD_RAID"] = {
         ["HEAD"] = {
@@ -1832,7 +1832,7 @@ RecommendedStatsData_BiS = {
         },
         ["NECK"] = {
             ["itemID"] = 104469,
-            ["pct"] = 50,
+            ["pct"] = 45,
             ["ilvl"] = 580,
             ["altItemID"] = 104543,
             ["altPct"] = 15,
@@ -1870,7 +1870,7 @@ RecommendedStatsData_BiS = {
             ["pct"] = 60,
             ["ilvl"] = 580,
             ["altItemID"] = 105515,
-            ["altPct"] = 20,
+            ["altPct"] = 15,
             ["altIlvl"] = 580,
             ["gemID"] = 76700,
             ["gemPct"] = 90,
@@ -1904,10 +1904,10 @@ RecommendedStatsData_BiS = {
         },
         ["WRIST"] = {
             ["itemID"] = 104595,
-            ["pct"] = 50,
+            ["pct"] = 45,
             ["ilvl"] = 580,
             ["altItemID"] = 104465,
-            ["altPct"] = 20,
+            ["altPct"] = 25,
             ["altIlvl"] = 580,
             ["enchantID"] = 4414,
             ["enchantPct"] = 100,
@@ -1930,7 +1930,7 @@ RecommendedStatsData_BiS = {
         },
         ["FINGER_1"] = {
             ["itemID"] = 104502,
-            ["pct"] = 45,
+            ["pct"] = 40,
             ["ilvl"] = 580,
             ["altItemID"] = 104610,
             ["altPct"] = 25,
@@ -1943,7 +1943,7 @@ RecommendedStatsData_BiS = {
         },
         ["FINGER_2"] = {
             ["itemID"] = 104447,
-            ["pct"] = 30,
+            ["pct"] = 25,
             ["ilvl"] = 580,
             ["altItemID"] = 96529,
             ["altPct"] = 15,
@@ -1965,11 +1965,11 @@ RecommendedStatsData_BiS = {
         },
         ["TRINKET_2"] = {
             ["itemID"] = 104426,
-            ["pct"] = 65,
+            ["pct"] = 70,
             ["ilvl"] = 580,
-            ["altItemID"] = 104576,
+            ["altItemID"] = 104924,
             ["altPct"] = 15,
-            ["altIlvl"] = 580,
+            ["altIlvl"] = 542,
             ["changedAt"] = "2000-01-01",
         },
         ["BACK"] = {
@@ -1979,7 +1979,7 @@ RecommendedStatsData_BiS = {
             ["enchantID"] = 4892,
             ["enchantPct"] = 95,
             ["gemID"] = 76671,
-            ["gemPct"] = 55,
+            ["gemPct"] = 60,
             ["changedAt"] = "2000-01-01",
         },
         ["MAIN_HAND"] = {
@@ -1992,21 +1992,21 @@ RecommendedStatsData_BiS = {
             ["enchantID"] = 4442,
             ["enchantPct"] = 100,
             ["gemID"] = 76671,
-            ["gemPct"] = 45,
+            ["gemPct"] = 50,
             ["changedAt"] = "2000-01-01",
         },
         ["OFF_HAND"] = {
-            ["itemID"] = 104525,
+            ["itemID"] = 104654,
             ["pct"] = 20,
             ["ilvl"] = 580,
-            ["altItemID"] = 104654,
-            ["altPct"] = 20,
+            ["altItemID"] = 104525,
+            ["altPct"] = 15,
             ["altIlvl"] = 580,
             ["enchantID"] = 4434,
-            ["enchantPct"] = 80,
+            ["enchantPct"] = 75,
             ["gemID"] = 76671,
             ["gemPct"] = 35,
-            ["changedAt"] = "2000-01-01",
+            ["changedAt"] = "2026-12-25",
         },
     },
     ["MAGE_FIRE_RAID"] = {

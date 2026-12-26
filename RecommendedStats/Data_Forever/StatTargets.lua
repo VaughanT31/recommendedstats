@@ -1,4 +1,4 @@
--- GENERATED 2026-12-24 - do not hand-edit
+-- GENERATED 2026-12-25 - do not hand-edit
 RecommendedStatsData_Targets = {
     ["DRUID_BALANCE_RAID"] = {
         ["crit"] = 49,
@@ -14,7 +14,7 @@ RecommendedStatsData_Targets = {
     },
     ["DRUID_RESTORATION_RAID"] = {},
     ["HUNTER_BEASTMASTERY_RAID"] = {
-        ["crit"] = 98,
+        ["crit"] = 84,
         ["critHigh"] = 99,
     },
     ["HUNTER_MARKSMANSHIP_RAID"] = {
@@ -38,7 +38,7 @@ RecommendedStatsData_Targets = {
         ["critHigh"] = 63,
     },
     ["PALADIN_HOLY_RAID"] = {
-        ["crit"] = 42,
+        ["crit"] = 28,
         ["critHigh"] = 126,
     },
     ["PALADIN_PROTECTION_RAID"] = {
@@ -46,7 +46,7 @@ RecommendedStatsData_Targets = {
         ["critHigh"] = 42,
     },
     ["PALADIN_RETRIBUTION_RAID"] = {
-        ["crit"] = 70,
+        ["crit"] = 77,
         ["critHigh"] = 105,
     },
     ["PRIEST_DISCIPLINE_RAID"] = {
