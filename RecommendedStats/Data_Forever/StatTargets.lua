@@ -1,4 +1,4 @@
--- GENERATED 2026-12-25 - do not hand-edit
+-- GENERATED 2026-12-26 - do not hand-edit
 RecommendedStatsData_Targets = {
     ["DRUID_BALANCE_RAID"] = {
         ["crit"] = 49,
@@ -14,7 +14,7 @@ RecommendedStatsData_Targets = {
     },
     ["DRUID_RESTORATION_RAID"] = {},
     ["HUNTER_BEASTMASTERY_RAID"] = {
-        ["crit"] = 84,
+        ["crit"] = 98,
         ["critHigh"] = 99,
     },
     ["HUNTER_MARKSMANSHIP_RAID"] = {
@@ -23,7 +23,7 @@ RecommendedStatsData_Targets = {
     },
     ["HUNTER_SURVIVAL_RAID"] = {
         ["crit"] = 98,
-        ["critHigh"] = 112,
+        ["critHigh"] = 98,
     },
     ["MAGE_ARCANE_RAID"] = {
         ["crit"] = 56,
@@ -39,7 +39,7 @@ RecommendedStatsData_Targets = {
     },
     ["PALADIN_HOLY_RAID"] = {
         ["crit"] = 28,
-        ["critHigh"] = 126,
+        ["critHigh"] = 119,
     },
     ["PALADIN_PROTECTION_RAID"] = {
         ["crit"] = 14,
@@ -50,7 +50,7 @@ RecommendedStatsData_Targets = {
         ["critHigh"] = 105,
     },
     ["PRIEST_DISCIPLINE_RAID"] = {
-        ["crit"] = 28,
+        ["crit"] = 14,
         ["critHigh"] = 28,
     },
     ["PRIEST_HOLY_RAID"] = {
@@ -58,8 +58,8 @@ RecommendedStatsData_Targets = {
         ["critHigh"] = 28,
     },
     ["PRIEST_SHADOW_RAID"] = {
-        ["crit"] = 42,
-        ["critHigh"] = 77,
+        ["crit"] = 35,
+        ["critHigh"] = 70,
     },
     ["ROGUE_ASSASSINATION_RAID"] = {
         ["crit"] = 98,
@@ -70,7 +70,7 @@ RecommendedStatsData_Targets = {
         ["critHigh"] = 98,
     },
     ["ROGUE_SUBTLETY_RAID"] = {
-        ["crit"] = 98,
+        ["crit"] = 91,
         ["critHigh"] = 105,
     },
     ["SHAMAN_ELEMENTAL_RAID"] = {
@@ -82,8 +82,8 @@ RecommendedStatsData_Targets = {
         ["critHigh"] = 98,
     },
     ["SHAMAN_RESTORATION_RAID"] = {
-        ["crit"] = 21,
-        ["critHigh"] = 35,
+        ["crit"] = 28,
+        ["critHigh"] = 42,
     },
     ["WARLOCK_AFFLICTION_RAID"] = {
         ["crit"] = 49,

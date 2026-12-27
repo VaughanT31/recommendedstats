@@ -1,4 +1,4 @@
--- GENERATED 2026-12-25 - do not hand-edit
+-- GENERATED 2026-12-26 - do not hand-edit
 RecommendedStatsData_Targets = {
     ["DEATHKNIGHT_BLOOD_RAID"] = {
         ["haste"] = 4642,
@@ -69,7 +69,7 @@ RecommendedStatsData_Targets = {
         ["hasteHigh"] = 14681,
         ["crit"] = 12777,
         ["critHigh"] = 14152,
-        ["mastery"] = 3172,
+        ["mastery"] = 3126,
         ["masteryHigh"] = 6172,
     },
     ["HUNTER_SURVIVAL_RAID"] = {

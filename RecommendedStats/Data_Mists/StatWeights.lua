@@ -1,4 +1,4 @@
--- GENERATED 2026-12-25 - do not hand-edit
+-- GENERATED 2026-12-26 - do not hand-edit
 RecommendedStatsData_StatWeights = {
     ["DEATHKNIGHT_BLOOD_RAID"] = {
         ["haste"] = -0.4307,
@@ -41,9 +41,9 @@ RecommendedStatsData_StatWeights = {
         ["mastery"] = -0.1766,
     },
     ["HUNTER_MARKSMANSHIP_RAID"] = {
-        ["haste"] = -0.103,
-        ["crit"] = -0.1667,
-        ["mastery"] = -0.5774,
+        ["haste"] = -0.1029,
+        ["crit"] = -0.1656,
+        ["mastery"] = -0.5934,
     },
     ["HUNTER_SURVIVAL_RAID"] = {
         ["haste"] = -0.1243,
