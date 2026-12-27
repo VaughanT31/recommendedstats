@@ -1,4 +1,4 @@
--- GENERATED 2026-12-26 - do not hand-edit
+-- GENERATED 2026-12-27 - do not hand-edit
 RecommendedStatsData_Talents = {
     ["DRUID_BALANCE_RAID"] = {
         ["n"] = 20,

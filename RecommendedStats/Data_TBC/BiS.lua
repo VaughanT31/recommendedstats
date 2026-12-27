@@ -1,4 +1,4 @@
--- GENERATED 2026-12-26 - do not hand-edit
+-- GENERATED 2026-12-27 - do not hand-edit
 RecommendedStatsData_BiS = {
     ["DRUID_BALANCE_RAID"] = {
         ["HEAD"] = {
@@ -1515,10 +1515,10 @@ RecommendedStatsData_BiS = {
     ["MAGE_FIRE_RAID"] = {
         ["HEAD"] = {
             ["itemID"] = 32525,
-            ["pct"] = 55,
+            ["pct"] = 60,
             ["ilvl"] = 151,
             ["altItemID"] = 31056,
-            ["altPct"] = 45,
+            ["altPct"] = 40,
             ["altIlvl"] = 146,
             ["enchantID"] = 3002,
             ["enchantPct"] = 95,
