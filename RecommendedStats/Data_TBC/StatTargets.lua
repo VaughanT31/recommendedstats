@@ -1,4 +1,4 @@
--- GENERATED 2026-12-28 - do not hand-edit
+-- GENERATED 2026-12-29 - do not hand-edit
 RecommendedStatsData_Targets = {
     ["DRUID_BALANCE_RAID"] = {
         ["crit"] = 325,
@@ -60,10 +60,10 @@ RecommendedStatsData_Targets = {
     },
     ["MAGE_FROST_RAID"] = {
         ["crit"] = 336,
-        ["critHigh"] = 393,
+        ["critHigh"] = 376,
         ["hit"] = 149,
         ["hitHigh"] = 163,
-        ["haste"] = 114,
+        ["haste"] = 83,
         ["hasteHigh"] = 187,
     },
     ["PALADIN_HOLY_RAID"] = {
@@ -143,9 +143,9 @@ RecommendedStatsData_Targets = {
         ["hasteHigh"] = 267,
     },
     ["WARLOCK_AFFLICTION_RAID"] = {
-        ["crit"] = 346,
-        ["critHigh"] = 387,
-        ["hit"] = 180,
+        ["crit"] = 339,
+        ["critHigh"] = 371,
+        ["hit"] = 178,
         ["hitHigh"] = 202,
         ["haste"] = 101,
         ["hasteHigh"] = 163,

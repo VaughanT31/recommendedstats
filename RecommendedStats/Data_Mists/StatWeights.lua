@@ -1,4 +1,4 @@
--- GENERATED 2026-12-28 - do not hand-edit
+-- GENERATED 2026-12-29 - do not hand-edit
 RecommendedStatsData_StatWeights = {
     ["DEATHKNIGHT_BLOOD_RAID"] = {
         ["haste"] = -0.4307,
@@ -58,7 +58,7 @@ RecommendedStatsData_StatWeights = {
     ["MAGE_FIRE_RAID"] = {
         ["haste"] = -0.1976,
         ["crit"] = -0.0374,
-        ["mastery"] = -0.0951,
+        ["mastery"] = -0.1333,
     },
     ["MAGE_FROST_RAID"] = {
         ["haste"] = -0.066,

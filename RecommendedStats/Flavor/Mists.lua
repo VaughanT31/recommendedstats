@@ -121,10 +121,15 @@ local SPEC_TOKENS = {
     [102] = "BALANCE",        [103] = "FERAL",        [104] = "GUARDIAN",  [105] = "RESTORATION", -- Druid
 }
 
+-- MoP Classic has the spec functions under C_SpecializationInfo; the old globals are only a
+-- fallback, since without a spec the panel has nothing to show.
 function F.GetSpec()
-    local idx = GetSpecialization and GetSpecialization()
-    if not idx then return nil end
-    local specID, name = GetSpecializationInfo(idx)
+    local SI = C_SpecializationInfo
+    local getIndex = (SI and SI.GetSpecialization) or GetSpecialization
+    local getInfo = (SI and SI.GetSpecializationInfo) or GetSpecializationInfo
+    local idx = getIndex and getIndex()
+    if not idx or idx == 0 or not getInfo then return nil end
+    local specID, name = getInfo(idx)
     return specID, name
 end
 
