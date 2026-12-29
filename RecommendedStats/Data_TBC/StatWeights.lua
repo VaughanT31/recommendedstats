@@ -1,4 +1,4 @@
--- GENERATED 2026-12-27 - do not hand-edit
+-- GENERATED 2026-12-28 - do not hand-edit
 RecommendedStatsData_StatWeights = {
     ["DRUID_BALANCE_RAID"] = {
         ["crit"] = -0.0857,
@@ -99,9 +99,9 @@ RecommendedStatsData_StatWeights = {
         ["haste"] = -0.3822,
     },
     ["WARLOCK_DEMONOLOGY_RAID"] = {
-        ["crit"] = -0.1158,
-        ["hit"] = -0.1068,
-        ["haste"] = -0.7909,
+        ["crit"] = -0.1231,
+        ["hit"] = -0.1036,
+        ["haste"] = -0.7835,
     },
     ["WARLOCK_DESTRUCTION_RAID"] = {
         ["crit"] = -0.0983,
@@ -113,8 +113,8 @@ RecommendedStatsData_StatWeights = {
         ["hit"] = -0.22,
     },
     ["WARRIOR_FURY_RAID"] = {
-        ["crit"] = -0.1064,
-        ["hit"] = -0.1842,
+        ["crit"] = -0.1053,
+        ["hit"] = -0.2107,
     },
     ["WARRIOR_PROTECTION_RAID"] = {
         ["crit"] = -0.1354,
