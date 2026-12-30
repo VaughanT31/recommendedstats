@@ -1,4 +1,4 @@
--- GENERATED 2026-12-29 - do not hand-edit
+-- GENERATED 2026-12-30 - do not hand-edit
 if (C_Seasons and C_Seasons.GetActiveSeason and C_Seasons.GetActiveSeason() == ((Enum and Enum.SeasonID and Enum.SeasonID.SeasonOfDiscovery) or 2)) then return end
 RecommendedStatsData_ItemEffects = {
     ["11662"] = {
@@ -215,9 +215,6 @@ RecommendedStatsData_ItemEffects = {
     },
     ["20627"] = {
         ["c"] = 2,
-    },
-    ["20628"] = {
-        ["sc"] = 1,
     },
     ["20686"] = {
         ["sh"] = 1,

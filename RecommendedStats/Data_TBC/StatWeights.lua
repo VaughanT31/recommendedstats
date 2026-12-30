@@ -1,4 +1,4 @@
--- GENERATED 2026-12-29 - do not hand-edit
+-- GENERATED 2026-12-30 - do not hand-edit
 RecommendedStatsData_StatWeights = {
     ["DRUID_BALANCE_RAID"] = {
         ["crit"] = -0.0857,
@@ -10,8 +10,8 @@ RecommendedStatsData_StatWeights = {
         ["hit"] = -0.1042,
     },
     ["DRUID_GUARDIAN_RAID"] = {
-        ["crit"] = -0.1639,
-        ["hit"] = -0.0769,
+        ["crit"] = -0.1674,
+        ["hit"] = -0.0783,
     },
     ["DRUID_RESTORATION_RAID"] = {
         ["haste"] = -0.5135,
