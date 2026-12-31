@@ -1,4 +1,4 @@
--- GENERATED 2026-12-30 - do not hand-edit
+-- GENERATED 2026-12-31 - do not hand-edit
 RecommendedStatsData_Talents = {
     ["DEATHKNIGHT_BLOOD_RAID"] = {
         ["n"] = 20,
@@ -1106,15 +1106,15 @@ RecommendedStatsData_Talents = {
             },
             {
                 ["spellID"] = 120479,
-                ["pct"] = 50,
+                ["pct"] = 55,
             },
             {
                 ["spellID"] = 125154,
-                ["pct"] = 40,
+                ["pct"] = 35,
             },
             {
                 ["spellID"] = 125893,
-                ["pct"] = 40,
+                ["pct"] = 35,
             },
             {
                 ["spellID"] = 125660,
@@ -1407,8 +1407,8 @@ RecommendedStatsData_Talents = {
         ["tiers"] = {
             {
                 ["spellID"] = 108920,
-                ["pct"] = 80,
-                ["altSpellID"] = 605,
+                ["pct"] = 85,
+                ["altSpellID"] = 108921,
                 ["altPct"] = 10,
             },
             {
@@ -1433,19 +1433,19 @@ RecommendedStatsData_Talents = {
             },
             {
                 ["spellID"] = 120517,
-                ["pct"] = 75,
+                ["pct"] = 70,
                 ["altSpellID"] = 110744,
-                ["altPct"] = 25,
+                ["altPct"] = 30,
             },
         },
         ["glyphs"] = {
             {
                 ["spellID"] = 55675,
-                ["pct"] = 90,
+                ["pct"] = 85,
             },
             {
                 ["spellID"] = 55673,
-                ["pct"] = 75,
+                ["pct"] = 80,
             },
             {
                 ["spellID"] = 145722,
@@ -1453,23 +1453,23 @@ RecommendedStatsData_Talents = {
             },
             {
                 ["spellID"] = 126174,
-                ["pct"] = 50,
+                ["pct"] = 45,
             },
             {
                 ["spellID"] = 126094,
                 ["pct"] = 40,
             },
             {
-                ["spellID"] = 14771,
-                ["pct"] = 30,
-            },
-            {
                 ["spellID"] = 119873,
                 ["pct"] = 30,
             },
             {
-                ["spellID"] = 55685,
-                ["pct"] = 20,
+                ["spellID"] = 14771,
+                ["pct"] = 25,
+            },
+            {
+                ["spellID"] = 126152,
+                ["pct"] = 25,
             },
         },
     },
